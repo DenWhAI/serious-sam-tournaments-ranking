@@ -15,7 +15,7 @@ const periodMarkup=r=>`<span class="period-start">${esc(r.from.slice(8)+' '+mont
 let manifest,game='BFE',index=0,view='simple',sort='Points',direction=-1,rows=[],meta,base=[],loadId=0;
 let profiles=new Map();
 const cache=new Map();
-async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=1940p').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
+async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=1940k').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
 function stateURL(){const p=new URLSearchParams({game,release:manifest.games[game][index].id,view,lang});history.replaceState(null,'','?'+p+(location.hash.startsWith('#game=')?'':location.hash))}
 function readURL(){const p=new URLSearchParams(location.hash.startsWith('#game=')?location.hash.slice(1):location.search);lang=p.get('lang')==='ru'?'ru':'en';applyLanguage(lang);game=p.get('game')==='TSE'?'TSE':'BFE';const list=manifest.games[game],id=p.get('release')||'';
  // Old links identify the current release by its end date.
@@ -34,13 +34,12 @@ async function load(motion=null){
  try{
   const [rating,metadata,previous]=await Promise.all([json(release.path+'/ranking.json'),json(release.path+'/meta.json'),index?json((list.find(r=>r.id===release.compareId)??list[index-1]).path+'/ranking.json'):Promise.resolve({players:[]})]);
   if(request!==loadId)return;meta=metadata;base=previous.players;
-  // Use the same counts in both views and downloads. Keep cached releases intact.
+  // The displayed breakdowns also feed the CSV and JSON downloads.
   const details=display[game]?.[release.id];
-  rows=rating.players.map(r=>{
-   const duels=details?.duels?.[r.name],stats=details?.formatStats?.[r.name];
-   const simple=duels?{...r.simple,Explanation:[r.simple.Explanation,'[Duel ×'+duels+']'].filter(Boolean).join(' ')}:r.simple;
-   return {...r,simple,advanced:stats?{...r.advanced,'Format Stats':stats}:r.advanced};
-  });
+  rows=rating.players.map(r=>({...r,advanced:{...r.advanced,
+   'Maps Stats':details?.mapStats?.[r.name]??r.advanced['Maps Stats'],
+   'Format Stats':details?.formatStats?.[r.name]??r.advanced['Format Stats']
+  }}));
   profiles=compareProfiles(rows,r=>{
    const prestige=r.historicalSeedPoints??r.raw?.prestige;
    return {...r.advanced,'Match Days':r.matchDays??r.advanced?.['Match Days'],
