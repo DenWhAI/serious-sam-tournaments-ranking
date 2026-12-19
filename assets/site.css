@@ -65,7 +65,7 @@ header{align-items:center}
 .settings{padding-block:12px}
 @media(min-width:801px){
  header{align-items:stretch}
- .settings{margin-block:10px 7px;padding-block:0;row-gap:4px;align-content:space-between}
+ .settings{margin-block:10px 7px;padding-block:0;row-gap:4px;align-content:center}
  .settings .language-label{margin-top:6px}
  .community-links p{display:flex;align-items:center;gap:.4em}
 }
@@ -176,7 +176,7 @@ td.expl,.expl-line,.ms{overflow-wrap:anywhere}
 .period-choice:is(:hover,:focus-visible){background:var(--panel2);outline-offset:-3px}
 .period-date,.period-description{display:block;overflow-wrap:anywhere}
 .period-description{font:10px/1.6 Consolas,monospace;letter-spacing:.25px;color:var(--muted);margin-top:4px;text-transform:none}
-.period-start{margin-right:.24em}
+.period-start{margin-right:.32em}
 .period-date .period-start{color:var(--muted)}
 .period-date .period-end{color:#f3f3f3}
 @media(max-width:720px){
@@ -195,3 +195,8 @@ td.expl,.expl-line,.ms{overflow-wrap:anywhere}
 .release-nav .wheel-ghost{visibility:hidden}
 .release-nav .wheel-ghost.months{visibility:visible}
 .release-nav .wheel-ghost button{pointer-events:none}
+
+@media(min-width:801px){
+ .settings{align-content:center;row-gap:7px}
+ .settings .control-label,.settings .language-label{margin-top:16px}
+}

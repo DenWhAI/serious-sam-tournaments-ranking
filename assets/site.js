@@ -1,6 +1,6 @@
 import {captureRows,animateRows,captureWheel,animateWheel} from './motion.js';
 import { renderDocs } from './system.js?v=1940p';
-import {strings,applyLanguage} from './i18n.js?v=1940p';
+import {strings,applyLanguage} from './i18n.js?v=1940h';
 import {compareProfiles} from './profile-metrics.js?v=20261121-profile-2';
 let lang='en',display={};
 
@@ -11,7 +11,7 @@ const signed=n=>n>0?'+'+n:String(n);
 const delta=(n,empty='—')=>`<small class="rating-delta ${n==null||n===0?'delta-flat':n>0?'delta-up':'delta-down'}">${n==null?empty:signed(n)}</small>`;
 const month=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',timeZone:'UTC'});
 const period=r=>`${r.from.slice(8)} ${month(r.from)} — ${r.to.slice(8)} ${month(r.to)} ${r.to.slice(0,4)}`;
-const periodMarkup=r=>`<span class="period-start">${esc(r.from.slice(8)+' '+month(r.from)+' — ')}</span><span class="period-end">${esc(r.to.slice(8)+' '+month(r.to)+' '+r.to.slice(0,4))}</span>`;
+const periodMarkup=r=>`<span class="period-start">${esc(r.from.slice(8)+' '+month(r.from)+' —')}</span><span class="period-end">${esc(r.to.slice(8)+' '+month(r.to)+' '+r.to.slice(0,4))}</span>`;
 let live,archive,manifest,game='BFE',index=0,view='simple',sort='Points',direction=-1,rows=[],meta,base=[],loadId=0;
 let profiles=new Map();
 const cache=new Map();
