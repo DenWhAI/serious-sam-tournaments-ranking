@@ -1,5 +1,5 @@
 import {captureRows,animateRows,captureWheel,animateWheel} from './motion.js';
-import { renderDocs } from './system.js?v=activity1';
+import { renderDocs } from './system.js?v=medina1';
 import {strings,applyLanguage} from './i18n.js?v=1940j';
 import {compareProfiles} from './profile-metrics.js?v=20261121-profile-2';
 let lang='en',display={};
