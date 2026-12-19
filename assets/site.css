@@ -200,3 +200,8 @@ td.expl,.expl-line,.ms{overflow-wrap:anywhere}
  .settings{align-content:center;row-gap:7px}
  .settings .control-label,.settings .language-label{margin-top:16px}
 }
+
+/* Give the caption its own row across the entire date navigation. */
+.release-nav{flex-wrap:wrap;row-gap:0;align-content:center}
+#release-kind{flex:0 0 100%;min-width:0;text-align:center;color:var(--dim);font:10px/1.8 Consolas,monospace;letter-spacing:.25px;text-wrap:balance;overflow-wrap:anywhere}
+@media(max-width:720px){#release-kind{font-size:9px;line-height:1.7}}
