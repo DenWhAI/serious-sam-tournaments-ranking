@@ -1,6 +1,6 @@
 import {captureRows,animateRows,captureWheel,animateWheel} from './motion.js';
-import { renderDocs } from './system.js?v=1940d';
-import {strings,applyLanguage} from './i18n.js?v=1940';
+import { renderDocs } from './system.js?v=1940p';
+import {strings,applyLanguage} from './i18n.js?v=1940p';
 import {compareProfiles} from './profile-metrics.js?v=20261121-profile-2';
 let lang='en',display={};
 
@@ -15,14 +15,14 @@ const periodMarkup=r=>`<span class="period-start">${esc(r.from.slice(8)+' '+mont
 let live,archive,manifest,game='BFE',index=0,view='simple',sort='Points',direction=-1,rows=[],meta,base=[],loadId=0;
 let profiles=new Map();
 const cache=new Map();
-async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=1940').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
+async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=1940p').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
 function stateURL(){const p=new URLSearchParams({game,release:manifest.games[game][index].id,view,lang});history.replaceState(null,'','?'+p+(location.hash.startsWith('#game=')?'':location.hash))}
 function readURL(){const p=new URLSearchParams(location.hash.startsWith('#game=')?location.hash.slice(1):location.search);lang=p.get('lang')==='ru'?'ru':'en';applyLanguage(lang);game=p.get('game')==='TSE'?'TSE':'BFE';manifest=archive.games[game].some(r=>r.id===p.get('release')||r.aliases?.includes(p.get('release')))?archive:live;$('series').value=manifest===archive?'archive':'live';const list=manifest.games[game];const found=list.findIndex(r=>r.id===p.get('release')||r.aliases?.includes(p.get('release')));index=found>=0?found:list.length-1;view=p.get('view')==='advanced'?'advanced':'simple';}
 async function load(motion=null){
  const request=++loadId;const list=manifest.games[game],release=list[index];
  document.documentElement.dataset.game=game;$('game').value=game;$('game-logo').src=`assets/logos/Serious${game}.png`;
  $('previous').disabled=index===0;$('next').disabled=index===list.length-1;
- $('ranking-title').innerHTML=periodMarkup(release);$('release-kind').textContent='';
+ $('ranking-title').innerHTML=periodMarkup(release);renderPeriods();
  const around=(date,offset)=>{const d=new Date(date+'T12:00:00Z');d.setUTCMonth(d.getUTCMonth()+offset);return d.toLocaleDateString('en-US',{month:'short',timeZone:'UTC'})};
  $('months-before').innerHTML=[-3,-2,-1].map(n=>`<span>${around(release.from,n)}</span>`).join('');
  $('months-after').innerHTML=[1,2,3].map(n=>`<span>${around(release.to,n)}</span>`).join('');
@@ -30,15 +30,25 @@ async function load(motion=null){
  $('status').textContent=motion?'':t('loading');$('rating-table').hidden=!motion;
  try{
   const [rating,metadata,previous]=await Promise.all([json(release.path+'/ranking.json'),json(release.path+'/meta.json'),index?json((list.find(r=>r.id===release.compareId)??list[index-1]).path+'/ranking.json'):Promise.resolve({players:[]})]);
-  if(request!==loadId)return;rows=rating.players;meta=metadata;base=previous.players;
+  if(request!==loadId)return;meta=metadata;base=previous.players;
+  // Use the same counts in both views and downloads. Keep cached releases intact.
+  const details=display[game]?.[release.id];
+  rows=rating.players.map(r=>{
+   const duels=details?.duels?.[r.name],stats=details?.formatStats?.[r.name];
+   const simple=duels?{...r.simple,Explanation:[r.simple.Explanation,'[Duel ×'+duels+']'].filter(Boolean).join(' ')}:r.simple;
+   return {...r,simple,advanced:stats?{...r.advanced,'Format Stats':stats}:r.advanced};
+  });
   profiles=compareProfiles(rows,r=>{
    const prestige=r.historicalSeedPoints??r.raw?.prestige;
    return {...r.advanced,'Match Days':r.matchDays??r.advanced?.['Match Days'],
     Prestige:prestige>0?String(Math.round(prestige)):''};
   });
-  $('json-download').href=release.path+'/ranking.json';
+  const snapshot=$('json-download');
+  if(snapshot.href.startsWith('blob:'))URL.revokeObjectURL(snapshot.href);
+  snapshot.href=URL.createObjectURL(new Blob([JSON.stringify({...rating,players:rows},null,2)],{type:'application/json'}));
+  snapshot.download='ranking.json';
   document.title=`${game} · ${period(release)} | Serious Sam Tournaments`;
-  $('status').textContent='';$('rating-table').hidden=false;stateURL();render();renderDocs(meta,lang);releaseSummary();if(motion){animateRows(motion.rows);animateWheel(motion.wheel,motion.direction)}
+  $('status').textContent='';$('rating-table').hidden=false;stateURL();render();renderDocs(meta,lang);releaseSummary();if(motion){animateRows(motion.rows);if(picker.hidden)animateWheel(motion.wheel,motion.direction)}
  }catch(e){if(request!==loadId)return;$('rating-table').hidden=true;$('status').replaceChildren(document.createTextNode(t('failed')));const retry=document.createElement('button');retry.textContent=t('retry');retry.onclick=()=>load();$('status').append(retry);console.error(e)}
 }
 const previous=r=>base.find(p=>p.name.toLowerCase()===r.name.toLowerCase());
@@ -56,7 +66,7 @@ function expl(text,profile){
  return `<div class="explanation-badges">${badges}</div>`+line('STRONG',profile.strong)+line('WEAK',profile.weak);
 }
 function cell(r,key){
- const v=key==='Format Stats'?(display[game]?.[manifest.games[game][index].id]?.formatStats?.[r.name]??value(r,key)):value(r,key),raw=r.raw||{};
+ const v=value(r,key),raw=r.raw||{};
  if(key==='PointsChange')return `<td class="points-change" title="${t('pointsMovement')}">${delta(v,base.length?'new':'—')}</td>`;
  if(key==='RankChange')return `<td class="movement" title="${t('movement')}">${delta(v)}</td>`;
  if(key==='#')return `<td class="rank">${String(r.rank).padStart(2,'0')}</td>`;
@@ -89,17 +99,17 @@ function render(){
  $('player-count').textContent=`${filtered.length} / ${rows.length} ${t('players').toUpperCase()}`;
 }
 $('game').onchange=()=>{const id=manifest.games[game][index].id;game=$('game').value;index=manifest.games[game].findIndex(r=>r.id===id);if(index<0)index=manifest.games[game].length-1;sort='Points';direction=-1;$('search').value='';load()};
-function changeRelease(target){if(target===index||target<0||target>=manifest.games[game].length)return;const motion={rows:captureRows(),wheel:captureWheel(),direction:target>index?1:-1};index=target;load(motion)}
+function changeRelease(target){if(target===index||target<0||target>=manifest.games[game].length)return;const motion={rows:captureRows(),wheel:picker.hidden?captureWheel():null,direction:target>index?1:-1};index=target;load(motion)}
 $('previous').onclick=()=>changeRelease(index-1);$('next').onclick=()=>changeRelease(index+1);
 for(const name of ['simple','advanced'])$(name).onclick=()=>{view=name;sort='Points';direction=-1;if(rows.length){stateURL();render()}};
 $('search').oninput=()=>{if(rows.length)render()};
 $('download').onclick=event=>{
- if(view!=='simple'||!rows.length||$('status').textContent)return;
+ if(!rows.length||$('status').textContent)return;
  event.preventDefault();
- const columns=Object.keys(rows[0].simple);
+ const columns=Object.keys(rows[0][view]);
  const quote=v=>'"'+String(v??'').replaceAll('"','""')+'"';
  const records=rows.map(r=>columns.map(key=>{
-  const value=r.simple[key];
+  const value=r[view][key];
   if(key!=='Explanation')return value;
   const tags=explanationTags(value).map(tag=>'['+tag+']');
   const {strong,weak}=profiles.get(r);
@@ -109,17 +119,82 @@ $('download').onclick=event=>{
  const csv=[columns,...records].map(record=>record.map(quote).join(',')).join('\r\n')+'\r\n';
  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
  const link=document.createElement('a');
- link.href=url;link.download='simple.csv';link.click();
+ link.href=url;link.download=view+'.csv';link.click();
  setTimeout(()=>URL.revokeObjectURL(url),1000);
 };
 window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#game=')){readURL();load()}});
+function releaseDetails(r,i){
+ const d=display[game]?.[r.id]||{};
+ const title=d.number===0?'':t('release')+' №'+(d.number??i+1);
+ return [title,d.labels?.[lang]||d.label,d.events?.[lang]||d.weekends].filter(Boolean).join(' · ');
+}
+const picker=$('period-options'),trigger=$('period-toggle');
+function fitPicker(){
+ const limit=document.querySelector('.rating-subtitle').getBoundingClientRect().bottom;
+ const available=trigger.getBoundingClientRect().top-limit-16;
+ picker.style.maxHeight=Math.max(0,Math.min(available,window.innerHeight-trigger.offsetHeight-46))+'px';
+}
+function revealOption(el){
+ if(!el)return;
+ const rect=el.getBoundingClientRect(),box=picker.getBoundingClientRect();
+ if(rect.top<box.top)picker.scrollTop+=rect.top-box.top-2;
+ if(rect.bottom>box.bottom)picker.scrollTop+=rect.bottom-box.bottom+2;
+}
+function renderPeriods(){
+ const list=manifest.games[game],year=list.at(-1).to.slice(0,4);
+ picker.innerHTML=list.map((r,i)=>{
+  const tone=(Number(year)-Number(r.to.slice(0,4)))%3;
+  return '<button type="button" class="period-choice tone-'+tone+'" data-index="'+i+'" aria-pressed="'+(i===index)+'"><span class="period-date">'+periodMarkup(r)+'</span><span class="period-description">'+esc(releaseDetails(r,i)).replace(/SW (\d+)/g,'SW&nbsp;$1')+'</span></button>';
+ }).join('');
+ picker.setAttribute('aria-label',t('period'));
+ trigger.setAttribute('aria-label',t('period')+' · '+period(list[index]));
+ if(!picker.hidden){fitPicker();revealOption(picker.children[index])}
+}
+trigger.onclick=()=>{
+ stopPeriodMotion();
+ picker.hidden=!picker.hidden;
+ trigger.setAttribute('aria-expanded',String(!picker.hidden));
+ if(picker.hidden)return;
+ fitPicker();
+ revealOption(picker.children[index]);
+ // Reveal a menu opened near the viewport edge, then let it scroll with the page.
+ const top=picker.getBoundingClientRect().top;
+ if(top<8)window.scrollBy({top:top-8,behavior:'instant'});
+};
+picker.onclick=event=>{
+ const option=event.target.closest('button[data-index]');
+ if(!option)return;
+ trigger.focus({preventScroll:true});
+ changeRelease(Number(option.dataset.index));
+};
+function focusPeriod(i){
+ const el=picker.children[i];
+ if(el){el.focus({preventScroll:true});revealOption(el)}
+}
+trigger.onkeydown=event=>{
+ if(!['ArrowUp','ArrowDown'].includes(event.key))return;
+ event.preventDefault();
+ if(picker.hidden)trigger.click();
+ focusPeriod(index);
+};
+picker.onkeydown=event=>{
+ const i=Number(event.target.dataset.index);
+ const next={ArrowUp:i-1,ArrowDown:i+1,Home:0,End:picker.children.length-1};
+ if(Object.hasOwn(next,event.key)){event.preventDefault();focusPeriod(next[event.key])}
+};
+new ResizeObserver(()=>{if(!picker.hidden)fitPicker()}).observe(document.querySelector('header'));
+function stopPeriodMotion(){
+ document.querySelectorAll('.release-nav .wheel-ghost').forEach(n=>n.remove());
+ document.querySelectorAll('.release-center,.months').forEach(el=>el.getAnimations().forEach(a=>a.cancel()));
+}
+window.addEventListener('resize',()=>{stopPeriodMotion();if(!picker.hidden)fitPicker()});
 function releaseSummary(){
  const r=manifest.games[game][index],d=display[game]?.[r.id]||{};
- const label=d.labels?.[lang]||d.label;
- const title=d.number===0?label:`${t('release')} №${d.number??index+1}`;
- $('release-kind').textContent=[title,d.number===0?null:label,d.weekends,
-  d.matches!=null?`${d.matches} ${t('matches')}`:null,`${rows.length} ${t('players')}`].filter(Boolean).join(' · ');
+ $('release-kind').textContent=[releaseDetails(r,index),d.matches!=null?d.matches+' '+t('matches'):null,rows.length+' '+t('players')].filter(Boolean).join(' · ');
+ renderPeriods();
 }
+
+
 $('language').onchange=()=>{lang=$('language').value;try{localStorage.setItem('ranking-language',lang)}catch{}applyLanguage(lang);if(meta){stateURL();render();renderDocs(meta,lang);releaseSummary()}};
 $('series').onchange=()=>{manifest=$('series').value==='archive'?archive:live;index=manifest.games[game].length-1;$('search').value='';load()};
 try{[live,display,archive]=await Promise.all([json('data/manifest.json'),json('data/release-display.json'),json('data/archive113.json')]);readURL();await load()}catch(e){$('status').textContent=t('archiveFailed');console.error(e)}

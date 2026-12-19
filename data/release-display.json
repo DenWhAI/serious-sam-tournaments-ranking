@@ -199,7 +199,20 @@
         "ru": "Предвыпуск 2025",
         "en": "2025 Preliminary Release"
       },
-      "matches": 15
+      "matches": 15,
+      "events": {
+        "en": "19 Oct – 09 Nov",
+        "ru": "19.10–09.11"
+      },
+      "duels": {
+        "Supersniper98": 2,
+        "PACUL": 3,
+        "Fora": 1,
+        "Kleer": 2,
+        "TaWRe": 5,
+        "Rukimichimoshi": 4,
+        "LIKBEZ": 1
+      }
     },
     "2025-12-31-113": {
       "number": 1,
@@ -207,7 +220,22 @@
         "ru": "2025",
         "en": "2025"
       },
-      "matches": 23
+      "matches": 23,
+      "events": {
+        "en": "15 Nov – 28 Dec",
+        "ru": "15.11–28.12"
+      },
+      "duels": {
+        "Clow": 6,
+        "Supersniper98": 2,
+        "TaWRe": 1,
+        "Kleer": 4,
+        "Fora": 2,
+        "PACUL": 2,
+        "Almol": 2,
+        "Denger": 1,
+        "Silver": 2
+      }
     },
     "2026-07-01-113": {
       "number": 2,
@@ -216,7 +244,22 @@
         "ru": "2026 до Летнего Турнира"
       },
       "matches": 87,
-      "weekends": "SW 154 — SW 171"
+      "weekends": "SW 154 — SW 171",
+      "duels": {
+        "Clow": 16,
+        "TaWRe": 4,
+        "Supersniper98": 19,
+        "Fora": 5,
+        "Chlorozom": 9,
+        "Rukimichimoshi": 16,
+        "Happiness": 7,
+        "Peredoz": 3,
+        "Almol": 4,
+        "KANE": 2,
+        "TAHK": 3,
+        "Alezanco": 10,
+        "Silver": 2
+      }
     },
     "2026-09-01-113": {
       "number": 3,
@@ -224,7 +267,25 @@
         "en": "Only Summer Tournament 2026",
         "ru": "Только Летний Турнир 2026"
       },
-      "matches": 29
+      "matches": 29,
+      "events": {
+        "ru": "19.07–30.08",
+        "en": "19 Jul – 30 Aug"
+      },
+      "duels": {
+        "Clow": 4,
+        "TaWRe": 7,
+        "Supersniper98": 6,
+        "Fora": 6,
+        "Rukimichimoshi": 3,
+        "SeriousAle": 4,
+        "Almol": 4,
+        "Denger": 6,
+        "TAHK": 4,
+        "Alezanco": 4,
+        "KANE": 4,
+        "LIKBEZ": 6
+      }
     },
     "2026-11-15-113": {
       "number": 4,
@@ -233,42 +294,262 @@
         "ru": "1-й выпуск после Летнего Турнира 2026"
       },
       "matches": 43,
-      "weekends": "SW 172 — SW 179"
+      "weekends": "SW 172 — SW 179",
+      "duels": {
+        "Clow": 13,
+        "Fora": 11,
+        "Supersniper98": 6,
+        "Rukimichimoshi": 7,
+        "Chlorozom": 7,
+        "SeriousAle": 4,
+        "TAHK": 4,
+        "Denger": 2,
+        "Almol": 6,
+        "LIKBEZ": 4
+      }
     },
     "2025-11-09-1940-pre": {
       "number": 0,
       "matches": 15,
       "labels": {
-        "ru": "Предвыпуск",
-        "en": "Preliminary"
+        "ru": "Предвыпуск 2025",
+        "en": "2025 Preliminary Release"
+      },
+      "events": {
+        "en": "19 Oct – 09 Nov",
+        "ru": "19.10–09.11"
+      },
+      "duels": {
+        "Supersniper98": 2,
+        "PACUL": 3,
+        "Fora": 1,
+        "Kleer": 2,
+        "TaWRe": 5,
+        "Rukimichimoshi": 4,
+        "LIKBEZ": 1
+      },
+      "formatStats": {
+        "Supersniper98": "Freq: team ×2",
+        "PACUL": "Freq: Duel ×3",
+        "Fora": "Freq: elimination ×2",
+        "Kleer": "Freq: Duel ×2",
+        "TaWRe": "Freq: Duel ×5",
+        "Chlorozom": "Freq: team ×2",
+        "Rukimichimoshi": "Freq: Duel ×4",
+        "KANE": "Freq: elimination ×2",
+        "Denger": "Freq: team ×1",
+        "TAHK": "Freq: team ×1",
+        "Unreal": "Freq: team ×1",
+        "LIKBEZ": "Freq: elimination ×2",
+        "Krieger": "Freq: elimination ×2"
       }
     },
     "2025-12-31-1940-december": {
       "number": 1,
       "matches": 23,
-      "labels": {}
+      "labels": {
+        "ru": "2025",
+        "en": "2025"
+      },
+      "events": {
+        "en": "15 Nov – 28 Dec",
+        "ru": "15.11–28.12"
+      },
+      "duels": {
+        "Clow": 6,
+        "Supersniper98": 2,
+        "Kleer": 4,
+        "Fora": 2,
+        "TaWRe": 1,
+        "PACUL": 2,
+        "Denger": 1,
+        "Almol": 2,
+        "Silver": 2
+      },
+      "formatStats": {
+        "Clow": "Freq: Duel ×6",
+        "Supersniper98": "Freq: elimination ×3",
+        "Kleer": "Freq: Duel ×4",
+        "Fora": "Freq: team ×4",
+        "TaWRe": "Freq: Duel ×1",
+        "Chlorozom": "Freq: elimination ×3",
+        "Rukimichimoshi": "Freq: team ×4",
+        "PACUL": "Freq: Duel ×2",
+        "TAHK": "Freq: team ×3",
+        "KANE": "Freq: team ×2",
+        "Denger": "Freq: elimination ×3",
+        "LIKBEZ": "Freq: team ×2",
+        "Krieger": "Freq: elimination ×2",
+        "Almol": "Freq: Duel ×2",
+        "Silver": "Freq: Duel ×2"
+      }
     },
     "2026-07-01-1940-0726": {
       "number": 2,
       "matches": 87,
-      "labels": {}
+      "labels": {
+        "en": "2026 until Summer Tournament",
+        "ru": "2026 до Летнего Турнира"
+      },
+      "weekends": "SW 154 — SW 171",
+      "duels": {
+        "Clow": 16,
+        "TaWRe": 4,
+        "Fora": 5,
+        "Supersniper98": 19,
+        "Rukimichimoshi": 16,
+        "Happiness": 7,
+        "Peredoz": 3,
+        "Chlorozom": 9,
+        "TAHK": 3,
+        "KANE": 2,
+        "Alezanco": 10,
+        "Almol": 4,
+        "Silver": 2
+      },
+      "formatStats": {
+        "Clow": "Freq: team ×20",
+        "TaWRe": "Freq: Duel ×4",
+        "Fora": "Freq: Duel ×5",
+        "Supersniper98": "Freq: Duel ×19",
+        "Kleer": "Freq: multi ×1",
+        "Rukimichimoshi": "Freq: Duel ×16",
+        "Happiness": "Freq: Duel ×7",
+        "Peredoz": "Freq: team ×5",
+        "Chlorozom": "Freq: Duel ×9",
+        "TAHK": "Freq: team ×12",
+        "KANE": "Freq: Duel ×2",
+        "Alezanco": "Freq: Duel ×10",
+        "LIKBEZ": "Freq: team ×2",
+        "Almol": "Freq: team ×16",
+        "PACUL": "Freq: elimination ×2",
+        "Unreal": "Freq: team ×1",
+        "EviL_GhosT": "Freq: team ×1",
+        "Dragonfly": "Freq: team ×1",
+        "Silver": "Freq: team ×16",
+        "Bio-mechanoid": "Freq: team ×2",
+        "Snake-Eyed": "Freq: team ×2",
+        "Kostyan": "Freq: multi ×1",
+        "Overlord": "Freq: team ×2",
+        "TURMS": "Freq: team ×2"
+      }
     },
     "2026-09-01-1940-0926": {
       "number": 3,
       "matches": 29,
-      "labels": {}
+      "labels": {
+        "en": "Only Summer Tournament 2026",
+        "ru": "Только Летний Турнир 2026"
+      },
+      "events": {
+        "ru": "19.07–30.08",
+        "en": "19 Jul – 30 Aug"
+      },
+      "duels": {
+        "Clow": 4,
+        "TaWRe": 7,
+        "Fora": 6,
+        "Supersniper98": 6,
+        "LIKBEZ": 6,
+        "Rukimichimoshi": 3,
+        "SeriousAle": 4,
+        "Denger": 6,
+        "TAHK": 4,
+        "Almol": 4,
+        "KANE": 4,
+        "Alezanco": 4
+      },
+      "formatStats": {
+        "Clow": "Freq: Duel ×4",
+        "TaWRe": "Freq: Duel ×7",
+        "Fora": "Freq: Duel ×6",
+        "Supersniper98": "Freq: Duel ×6",
+        "LIKBEZ": "Freq: Duel ×6",
+        "Rukimichimoshi": "Freq: Duel ×3",
+        "SeriousAle": "Freq: Duel ×4",
+        "Denger": "Freq: Duel ×6",
+        "TAHK": "Freq: Duel ×4",
+        "Almol": "Freq: Duel ×4",
+        "KANE": "Freq: Duel ×4",
+        "Alezanco": "Freq: Duel ×4"
+      }
     },
     "2026-11-15-1940-1126": {
       "number": 4,
       "matches": 43,
-      "labels": {}
+      "labels": {
+        "en": "1st release after Summer Tournament 2026",
+        "ru": "1-й выпуск после Летнего Турнира 2026"
+      },
+      "weekends": "SW 172 — SW 179",
+      "duels": {
+        "Clow": 13,
+        "Fora": 11,
+        "Supersniper98": 6,
+        "LIKBEZ": 4,
+        "Chlorozom": 7,
+        "Rukimichimoshi": 7,
+        "TAHK": 4,
+        "SeriousAle": 4,
+        "Denger": 2,
+        "Almol": 6
+      },
+      "formatStats": {
+        "Clow": "Freq: Duel ×13",
+        "Fora": "Freq: Duel ×11",
+        "Supersniper98": "Freq: team ×6",
+        "LIKBEZ": "Freq: Duel ×4",
+        "Chlorozom": "Freq: Duel ×7",
+        "Rukimichimoshi": "Freq: Duel ×7",
+        "TAHK": "Freq: Duel ×4",
+        "SeriousAle": "Freq: Duel ×4",
+        "KANE": "Freq: team ×1",
+        "Denger": "Freq: Duel ×2",
+        "Almol": "Freq: Duel ×6",
+        "Alezanco": "Freq: team ×6",
+        "NekoRanger": "Freq: team ×1"
+      }
     },
     "2026-12-06-1940-1226": {
       "number": 5,
       "matches": 55,
       "labels": {
-        "ru": "Весь период · Δ к №4",
-        "en": "Full period · Δ vs #4"
+        "en": "2nd release after Summer Tournament 2026",
+        "ru": "2-й выпуск после Летнего Турнира 2026"
+      },
+      "events": {
+        "en": "SW 172 — SW 181 · Seven Years Anniversary",
+        "ru": "SW 172 — SW 181 · Семилетие турниров"
+      },
+      "duels": {
+        "Clow": 16,
+        "Fora": 12,
+        "LIKBEZ": 4,
+        "Supersniper98": 8,
+        "Chlorozom": 9,
+        "Rukimichimoshi": 9,
+        "TAHK": 6,
+        "SeriousAle": 4,
+        "Daniel": 2,
+        "Denger": 2,
+        "Almol": 6,
+        "Alezanco": 4
+      },
+      "formatStats": {
+        "Clow": "Freq: Duel ×16",
+        "Fora": "Freq: Duel ×12",
+        "LIKBEZ": "Freq: Duel ×4",
+        "Supersniper98": "Freq: Duel ×8",
+        "Chlorozom": "Freq: Duel ×9",
+        "Rukimichimoshi": "Freq: Duel ×9",
+        "TAHK": "Freq: Duel ×6",
+        "SeriousAle": "Freq: Duel ×4",
+        "Daniel": "Freq: Duel ×2",
+        "KANE": "Freq: team ×1",
+        "Denger": "Freq: team ×2",
+        "Almol": "Freq: Duel ×6",
+        "Alezanco": "Freq: team ×6",
+        "NekoRanger": "Freq: elimination ×1"
       }
     }
   },
@@ -511,7 +792,21 @@
         "ru": "Предвыпуск 2025",
         "en": "2025 Preliminary Release"
       },
-      "matches": 29
+      "matches": 29,
+      "events": {
+        "en": "30 Aug – 08 Nov",
+        "ru": "30.08–08.11"
+      },
+      "duels": {
+        "Kleer": 4,
+        "TaWRe": 4,
+        "KANE": 3,
+        "Denger": 2,
+        "LIKBEZ": 2,
+        "Krieger": 5,
+        "Rukimichimoshi": 1,
+        "TAHK": 1
+      }
     },
     "2025-12-31-113": {
       "number": 1,
@@ -519,7 +814,25 @@
         "ru": "2025",
         "en": "2025"
       },
-      "matches": 42
+      "matches": 42,
+      "events": {
+        "en": "16 Nov – 28 Dec",
+        "ru": "16.11–28.12"
+      },
+      "duels": {
+        "Kleer": 7,
+        "Denger": 5,
+        "KANE": 12,
+        "TaWRe": 1,
+        "LIKBEZ": 11,
+        "Krieger": 5,
+        "Rukimichimoshi": 1,
+        "TAHK": 2,
+        "Supersniper98": 1,
+        "Almol": 2,
+        "Chlorozom": 1,
+        "Rokunin": 2
+      }
     },
     "2026-07-01-113": {
       "number": 2,
@@ -528,7 +841,34 @@
         "ru": "2026 до Летнего Турнира"
       },
       "matches": 162,
-      "weekends": "SW 154 — SW 171"
+      "weekends": "SW 154 — SW 171",
+      "duels": {
+        "Kleer": 4,
+        "TaWRe": 20,
+        "KANE": 23,
+        "Denger": 16,
+        "LIKBEZ": 18,
+        "Rukimichimoshi": 12,
+        "Krieger": 6,
+        "TAHK": 5,
+        "Supersniper98": 3,
+        "Almol": 15,
+        "Happiness": 4,
+        "Clow": 4,
+        "Peredoz": 1,
+        "Chlorozom": 3,
+        "NekoRanger": 18,
+        "Solomon": 10,
+        "Rokunin": 10,
+        "Baltica": 2,
+        "Overlord": 8,
+        "Mr.Chocolate": 16,
+        "Bio-mechanoid": 2,
+        "Cofein": 2,
+        "TURMS": 6,
+        "Kostyan": 4,
+        "Snake-Eyed": 6
+      }
     },
     "2026-09-01-113": {
       "number": 3,
@@ -536,7 +876,38 @@
         "en": "Only Summer Tournament 2026",
         "ru": "Только Летний Турнир 2026"
       },
-      "matches": 91
+      "matches": 91,
+      "events": {
+        "ru": "19.07–31.08",
+        "en": "19 Jul – 31 Aug"
+      },
+      "duels": {
+        "TaWRe": 7,
+        "LIKBEZ": 6,
+        "KANE": 4,
+        "Denger": 8,
+        "Fora": 5,
+        "TAHK": 5,
+        "Rukimichimoshi": 3,
+        "Almol": 4,
+        "Supersniper98": 3,
+        "Clow": 3,
+        "NekoRanger": 11,
+        "SeriousAle": 3,
+        "Alezanco": 1,
+        "Rokunin": 12,
+        "Telepuzik": 13,
+        "Silver": 6,
+        "Baltica": 6,
+        "Nics": 12,
+        "Overlord": 12,
+        "CursedBun": 6,
+        "Bio-mechanoid": 14,
+        "Mr.Chocolate": 14,
+        "GEO": 5,
+        "Cofein": 13,
+        "TURMS": 6
+      }
     },
     "2026-11-15-113": {
       "number": 4,
@@ -545,42 +916,363 @@
         "ru": "1-й выпуск после Летнего Турнира 2026"
       },
       "matches": 47,
-      "weekends": "SW 172 — SW 179"
+      "weekends": "SW 172 — SW 179",
+      "duels": {
+        "LIKBEZ": 7,
+        "Denger": 6,
+        "KANE": 7,
+        "TaWRe": 2,
+        "Rukimichimoshi": 2,
+        "TAHK": 4,
+        "Almol": 5,
+        "Chlorozom": 3,
+        "NekoRanger": 6,
+        "Rokunin": 2,
+        "Dima": 6,
+        "Nics": 2,
+        "Mr.Chocolate": 2,
+        "TURMS": 2
+      }
     },
     "2025-11-09-1940-pre": {
       "number": 0,
       "matches": 29,
       "labels": {
-        "ru": "Предвыпуск",
-        "en": "Preliminary"
+        "ru": "Предвыпуск 2025",
+        "en": "2025 Preliminary Release"
+      },
+      "events": {
+        "en": "30 Aug – 08 Nov",
+        "ru": "30.08–08.11"
+      },
+      "duels": {
+        "Kleer": 4,
+        "TaWRe": 4,
+        "Denger": 2,
+        "KANE": 3,
+        "LIKBEZ": 2,
+        "Krieger": 5,
+        "TAHK": 1,
+        "Rukimichimoshi": 1
+      },
+      "formatStats": {
+        "Kleer": "Freq: Duel ×4",
+        "TaWRe": "Freq: Duel ×4",
+        "Denger": "Freq: multi ×2",
+        "KANE": "Freq: Duel ×3",
+        "LIKBEZ": "Freq: Duel ×2",
+        "Krieger": "Freq: Duel ×5",
+        "TAHK": "Freq: multi ×2",
+        "Rukimichimoshi": "Freq: multi ×1",
+        "Fora": "Freq: elimination ×1",
+        "Almol": "Freq: multi ×2",
+        "Kayden": "Freq: multi ×3",
+        "Rokunin": "Freq: multi ×3",
+        "Solomon": "Freq: multi ×3",
+        "Baltica": "Freq: multi ×2",
+        "Bio-mechanoid": "Freq: team ×3",
+        "Kitten": "Freq: team ×3",
+        "Kostyan": "Freq: war games ×1",
+        "Cofein": "Freq: team ×3",
+        "dragonfly.lover": "Freq: team ×3",
+        "Mr.Chocolate": "Freq: war games ×3",
+        "Пчюлень": "Freq: war games ×1",
+        "Snake-Eyed": "Freq: war games ×1",
+        "youramayor": "Freq: multi ×1",
+        "semen": "Freq: war games ×1",
+        "JonyGrey": "Freq: war games ×1"
       }
     },
     "2025-12-31-1940-december": {
       "number": 1,
       "matches": 42,
-      "labels": {}
+      "labels": {
+        "ru": "2025",
+        "en": "2025"
+      },
+      "events": {
+        "en": "16 Nov – 28 Dec",
+        "ru": "16.11–28.12"
+      },
+      "duels": {
+        "Kleer": 7,
+        "KANE": 12,
+        "Denger": 5,
+        "TaWRe": 1,
+        "LIKBEZ": 11,
+        "Krieger": 5,
+        "Rukimichimoshi": 1,
+        "TAHK": 2,
+        "Supersniper98": 1,
+        "Almol": 2,
+        "Chlorozom": 1,
+        "Rokunin": 2
+      },
+      "formatStats": {
+        "Kleer": "Freq: Duel ×7",
+        "KANE": "Freq: Duel ×12",
+        "Denger": "Freq: Duel ×5",
+        "TaWRe": "Freq: Duel ×1",
+        "LIKBEZ": "Freq: Duel ×11",
+        "Krieger": "Freq: Duel ×5",
+        "Rukimichimoshi": "Freq: Duel ×1",
+        "TAHK": "Freq: team ×9",
+        "Supersniper98": "Freq: team ×4",
+        "Almol": "Freq: team ×4",
+        "Chlorozom": "Freq: team ×4",
+        "Fora": "Freq: elimination ×1",
+        "Solomon": "Freq: team ×4",
+        "Rokunin": "Freq: Duel ×2",
+        "Baltica": "Freq: multi ×1",
+        "Kitten": "Freq: team ×3",
+        "Kostyan": "Freq: team ×1",
+        "Cofein": "Freq: team ×1",
+        "Mr.Chocolate": "Freq: team ×4",
+        "Snake-Eyed": "Freq: team ×1"
+      }
     },
     "2026-07-01-1940-0726": {
       "number": 2,
       "matches": 162,
-      "labels": {}
+      "labels": {
+        "en": "2026 until Summer Tournament",
+        "ru": "2026 до Летнего Турнира"
+      },
+      "weekends": "SW 154 — SW 171",
+      "duels": {
+        "TaWRe": 20,
+        "LIKBEZ": 18,
+        "KANE": 23,
+        "Kleer": 4,
+        "Rukimichimoshi": 12,
+        "Denger": 16,
+        "Almol": 15,
+        "Happiness": 4,
+        "TAHK": 5,
+        "Krieger": 6,
+        "Supersniper98": 3,
+        "Peredoz": 1,
+        "Clow": 4,
+        "Chlorozom": 3,
+        "NekoRanger": 18,
+        "Mr.Chocolate": 16,
+        "Rokunin": 10,
+        "Solomon": 10,
+        "Overlord": 8,
+        "Bio-mechanoid": 2,
+        "Baltica": 2,
+        "Snake-Eyed": 6,
+        "Cofein": 2,
+        "Kostyan": 4,
+        "TURMS": 6
+      },
+      "formatStats": {
+        "TaWRe": "Freq: Duel ×20",
+        "LIKBEZ": "Freq: Duel ×18",
+        "KANE": "Freq: Duel ×23",
+        "Kleer": "Freq: Duel ×4",
+        "Rukimichimoshi": "Freq: Duel ×12",
+        "Denger": "Freq: Duel ×16",
+        "Almol": "Freq: Duel ×15",
+        "Happiness": "Freq: Duel ×4",
+        "TAHK": "Freq: team ×6",
+        "Krieger": "Freq: Duel ×6",
+        "Supersniper98": "Freq: Duel ×3",
+        "Peredoz": "Freq: Duel ×1",
+        "Fora": "Freq: war games ×2",
+        "Clow": "Freq: Duel ×4",
+        "Chlorozom": "Freq: Duel ×3",
+        "NekoRanger": "Freq: Duel ×18",
+        "Mr.Chocolate": "Freq: Duel ×16",
+        "Rokunin": "Freq: Duel ×10",
+        "Solomon": "Freq: Duel ×10",
+        "Overlord": "Freq: Duel ×8",
+        "Bio-mechanoid": "Freq: multi ×3",
+        "Baltica": "Freq: team ×5",
+        "Silver": "Freq: team ×2",
+        "Alezanco": "Freq: team ×2",
+        "Rufous": "Freq: multi ×2",
+        "PACUL": "Freq: war games ×1",
+        "Snake-Eyed": "Freq: Duel ×6",
+        "Cofein": "Freq: elimination ×3",
+        "Kostyan": "Freq: Duel ×4",
+        "TURMS": "Freq: Duel ×6"
+      }
     },
     "2026-09-01-1940-0926": {
       "number": 3,
       "matches": 91,
-      "labels": {}
+      "labels": {
+        "en": "Only Summer Tournament 2026",
+        "ru": "Только Летний Турнир 2026"
+      },
+      "events": {
+        "ru": "19.07–31.08",
+        "en": "19 Jul – 31 Aug"
+      },
+      "duels": {
+        "TaWRe": 7,
+        "LIKBEZ": 6,
+        "KANE": 4,
+        "Denger": 8,
+        "Almol": 4,
+        "TAHK": 5,
+        "Rukimichimoshi": 3,
+        "Supersniper98": 3,
+        "Fora": 5,
+        "Clow": 3,
+        "NekoRanger": 11,
+        "SeriousAle": 3,
+        "Telepuzik": 13,
+        "Rokunin": 12,
+        "Mr.Chocolate": 14,
+        "Overlord": 12,
+        "Bio-mechanoid": 14,
+        "Nics": 12,
+        "Baltica": 6,
+        "Alezanco": 1,
+        "Silver": 6,
+        "Cofein": 13,
+        "CursedBun": 6,
+        "TURMS": 6,
+        "GEO": 5
+      },
+      "formatStats": {
+        "TaWRe": "Freq: Duel ×7",
+        "LIKBEZ": "Freq: Duel ×6",
+        "KANE": "Freq: Duel ×4",
+        "Denger": "Freq: Duel ×8",
+        "Almol": "Freq: Duel ×4",
+        "TAHK": "Freq: Duel ×5",
+        "Rukimichimoshi": "Freq: Duel ×3",
+        "Supersniper98": "Freq: Duel ×3",
+        "Fora": "Freq: Duel ×5",
+        "Clow": "Freq: Duel ×3",
+        "NekoRanger": "Freq: Duel ×11",
+        "SeriousAle": "Freq: Duel ×3",
+        "Telepuzik": "Freq: Duel ×13",
+        "Rokunin": "Freq: Duel ×12",
+        "Mr.Chocolate": "Freq: Duel ×14",
+        "Overlord": "Freq: Duel ×12",
+        "Bio-mechanoid": "Freq: Duel ×14",
+        "Nics": "Freq: Duel ×12",
+        "Baltica": "Freq: Duel ×6",
+        "Alezanco": "Freq: Duel ×1",
+        "Silver": "Freq: Duel ×6",
+        "Cofein": "Freq: Duel ×13",
+        "CursedBun": "Freq: Duel ×6",
+        "TURMS": "Freq: Duel ×6",
+        "GEO": "Freq: Duel ×5"
+      }
     },
     "2026-11-15-1940-1126": {
       "number": 4,
       "matches": 47,
-      "labels": {}
+      "labels": {
+        "en": "1st release after Summer Tournament 2026",
+        "ru": "1-й выпуск после Летнего Турнира 2026"
+      },
+      "weekends": "SW 172 — SW 179",
+      "duels": {
+        "LIKBEZ": 7,
+        "Denger": 6,
+        "KANE": 7,
+        "TaWRe": 2,
+        "Rukimichimoshi": 2,
+        "Almol": 5,
+        "TAHK": 4,
+        "NekoRanger": 6,
+        "Chlorozom": 3,
+        "Rokunin": 2,
+        "Dima": 6,
+        "Mr.Chocolate": 2,
+        "Nics": 2,
+        "TURMS": 2
+      },
+      "formatStats": {
+        "LIKBEZ": "Freq: Duel ×7",
+        "Denger": "Freq: Duel ×6",
+        "KANE": "Freq: Duel ×7",
+        "TaWRe": "Freq: Duel ×2",
+        "Rukimichimoshi": "Freq: Duel ×2",
+        "Almol": "Freq: Duel ×5",
+        "TAHK": "Freq: Duel ×4",
+        "Fora": "Freq: team ×1",
+        "NekoRanger": "Freq: Duel ×6",
+        "Clow": "Freq: team ×1",
+        "Chlorozom": "Freq: Duel ×3",
+        "SeriousAle": "Freq: team ×1",
+        "Rokunin": "Freq: team ×4",
+        "Dima": "Freq: Duel ×6",
+        "Mr.Chocolate": "Freq: team ×8",
+        "Telepuzik": "Freq: team ×2",
+        "Overlord": "Freq: team ×4",
+        "Bio-mechanoid": "Freq: team ×4",
+        "Nics": "Freq: team ×2",
+        "Cofein": "Freq: team ×4",
+        "CursedBun": "Freq: team ×6",
+        "Foxtrot": "Freq: team ×2",
+        "TURMS": "Freq: team ×6",
+        "Kitten": "Freq: team ×2"
+      }
     },
     "2026-12-06-1940-1226": {
       "number": 5,
       "matches": 67,
       "labels": {
-        "ru": "Весь период · Δ к №4",
-        "en": "Full period · Δ vs #4"
+        "en": "2nd release after Summer Tournament 2026",
+        "ru": "2-й выпуск после Летнего Турнира 2026"
+      },
+      "events": {
+        "en": "SW 172 — SW 181 · Seven Years Anniversary",
+        "ru": "SW 172 — SW 181 · Семилетие турниров"
+      },
+      "duels": {
+        "LIKBEZ": 7,
+        "Denger": 6,
+        "KANE": 7,
+        "TaWRe": 2,
+        "Rukimichimoshi": 3,
+        "TAHK": 5,
+        "Almol": 5,
+        "Chlorozom": 3,
+        "NekoRanger": 6,
+        "Rokunin": 2,
+        "Dima": 7,
+        "Mr.Chocolate": 2,
+        "Telepuzik": 1,
+        "Nics": 2,
+        "TURMS": 4,
+        "KaVeron": 2
+      },
+      "formatStats": {
+        "LIKBEZ": "Freq: Duel ×7",
+        "Denger": "Freq: Duel ×6",
+        "KANE": "Freq: Duel ×7",
+        "TaWRe": "Freq: Duel ×2",
+        "Rukimichimoshi": "Freq: Duel ×3",
+        "TAHK": "Freq: Duel ×5",
+        "Almol": "Freq: Duel ×5",
+        "Fora": "Freq: war games ×2",
+        "Supersniper98": "Freq: team ×2",
+        "Chlorozom": "Freq: Duel ×3",
+        "NekoRanger": "Freq: Duel ×6",
+        "Rokunin": "Freq: team ×7",
+        "SeriousAle": "Freq: multi ×1",
+        "Clow": "Freq: team ×3",
+        "Dima": "Freq: Duel ×7",
+        "Mr.Chocolate": "Freq: team ×11",
+        "Telepuzik": "Freq: team ×5",
+        "Overlord": "Freq: team ×4",
+        "Bio-mechanoid": "Freq: team ×4",
+        "Nics": "Freq: team ×2",
+        "Alezanco": "Freq: team ×2",
+        "Cofein": "Freq: team ×9",
+        "Kitten": "Freq: team ×7",
+        "CursedBun": "Freq: team ×7",
+        "Foxtrot": "Freq: team ×2",
+        "TURMS": "Freq: team ×9",
+        "KaVeron": "Freq: Duel ×2"
       }
     }
   }
