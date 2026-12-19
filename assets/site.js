@@ -1,5 +1,5 @@
 import {captureRows,animateRows,captureWheel,animateWheel} from './motion.js';
-import { renderDocs } from './system.js?v=1940i';
+import { renderDocs } from './system.js?v=guide1';
 import {strings,applyLanguage} from './i18n.js?v=1940j';
 import {compareProfiles} from './profile-metrics.js?v=20261121-profile-2';
 let lang='en',display={};
@@ -15,7 +15,7 @@ const periodMarkup=r=>`<span class="period-start">${esc(r.from.slice(8)+' '+mont
 let manifest,game='BFE',index=0,view='simple',sort='Points',direction=-1,rows=[],meta,base=[],loadId=0;
 let profiles=new Map();
 const cache=new Map();
-async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=1940k').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
+async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=guide1').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
 function stateURL(){const p=new URLSearchParams({game,release:manifest.games[game][index].id,view,lang});history.replaceState(null,'','?'+p+(location.hash.startsWith('#game=')?'':location.hash))}
 function readURL(){const p=new URLSearchParams(location.hash.startsWith('#game=')?location.hash.slice(1):location.search);lang=p.get('lang')==='ru'?'ru':'en';applyLanguage(lang);game=p.get('game')==='TSE'?'TSE':'BFE';const list=manifest.games[game],id=p.get('release')||'';
  // Old links identify the current release by its end date.
@@ -77,7 +77,10 @@ function cell(r,key){
  if(key==='Raw Score')return `<td class="mono">${r.finalScore.toFixed(3)}</td>`;
  if(key==='Explanation')return `<td class="expl">${expl(v,profiles.get(r))}</td>`;
  if(key==='W-L')return `<td class="mono wl">${esc(v)}</td>`;
- if(key==='Wins'||key==='Losses'||key==='Draws')return `<td class="mono"><span class="${key==='Wins'?'w':key==='Losses'?'l':'d'}">${esc(v)}</span></td>`;
+ const count=display[game]?.[manifest.games[game][index].id]?.dq?.[r.name]?.[key];
+ const note=count?`<div class="rv dq-note">DQ +${count}</div>`:'';
+ if(key==='MapsPlayed')return `<td class="mono">${esc(v)}${note}</td>`;
+ if(key==='Wins'||key==='Losses'||key==='Draws')return `<td class="mono"><span class="${key==='Wins'?'w':key==='Losses'?'l':'d'}">${esc(v)}</span>${note}</td>`;
  if(key==='Maps Stats'||key==='Format Stats')return `<td class="ms">${esc(v).split('; ').map(x=>x.replace(/^(Best|Worst|Freq):/,'<span class="lbl">$1</span>').replace(/\(([+−-]?\d+(?:\.\d+)?)\)/g,(_,n)=>`(<span class="${Number(n.replace('−','-'))>0?'pos':Number(n.replace('−','-'))<0?'neg':'neutral'}">${n}</span>)`)).join('<br>')}</td>`;
  if(view==='advanced'){
   const shown=key==='Recency'&&numeric(v)?Number(Number(v).toFixed(2)):v;

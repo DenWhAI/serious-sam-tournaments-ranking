@@ -943,6 +943,33 @@
         "youramayor": "—",
         "semen": "—",
         "JonyGrey": "—"
+      },
+      "dq": {
+        "Solomon": {
+          "MapsPlayed": 1,
+          "Wins": 1,
+          "Losses": 0
+        },
+        "Rokunin": {
+          "MapsPlayed": 1,
+          "Wins": 1,
+          "Losses": 0
+        },
+        "Kitten": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        },
+        "Mr.Chocolate": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        },
+        "Snake-Eyed": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        }
       }
     },
     "2026-07-01-1940-0726": {
@@ -1016,6 +1043,18 @@
         "Cofein": "Best: Slumoner (+0.46); Worst: Unfinished Complex + Little Trouble + Cairo City + Shotty Trouble (-0.40); Freq: Yards of Death x2",
         "Kostyan": "Best: Medina (+0.17); Worst: Brkeen Chevap (-0.33); Freq: Cairo City x3",
         "TURMS": "Best: Unfinished Complex (-0.10); Worst: Tomb of Nefretari (-0.49); Freq: Medina x2"
+      },
+      "dq": {
+        "LIKBEZ": {
+          "MapsPlayed": 2,
+          "Wins": 0,
+          "Losses": 2
+        },
+        "KANE": {
+          "MapsPlayed": 2,
+          "Wins": 2,
+          "Losses": 0
+        }
       }
     },
     "2026-09-01-1940-0926": {
@@ -1082,6 +1121,43 @@
         "CursedBun": "Best: Cairo City (-0.05); Worst: Shotty Trouble (-0.33); Freq: Cairo City x2",
         "TURMS": "Best: Yards of Death (+0.75); Worst: Cairo City (+0.02); Freq: Brkeen Chevap x3",
         "GEO": "Best: Cairo City (-0.15); Worst: Yards of Death (-0.75); Freq: Cairo City x1"
+      },
+      "dq": {
+        "Almol": {
+          "MapsPlayed": 1,
+          "Wins": 1,
+          "Losses": 0
+        },
+        "Overlord": {
+          "MapsPlayed": 2,
+          "Wins": 2,
+          "Losses": 0
+        },
+        "Bio-mechanoid": {
+          "MapsPlayed": 3,
+          "Wins": 3,
+          "Losses": 0
+        },
+        "Nics": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        },
+        "Alezanco": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        },
+        "CursedBun": {
+          "MapsPlayed": 1,
+          "Wins": 1,
+          "Losses": 0
+        },
+        "GEO": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        }
       }
     },
     "2026-11-15-1940-1126": {
@@ -1143,6 +1219,23 @@
         "Foxtrot": "Best: Oasis (-0.12); Worst: Little Trouble (-0.37); Freq: Oasis x2",
         "TURMS": "Best: Slumoner (+0.25); Worst: Little Trouble (-0.01); Freq: Oasis x2",
         "Kitten": "Best: Shotty Trouble (-0.24); Worst: Oasis (-0.36); Freq: Oasis x2"
+      },
+      "dq": {
+        "Overlord": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        },
+        "Bio-mechanoid": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        },
+        "Nics": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        }
       }
     },
     "2026-12-06-1940-1226": {
@@ -1213,6 +1306,23 @@
         "Foxtrot": "Best: Oasis (-0.12); Worst: Little Trouble (-0.37); Freq: Oasis x2",
         "TURMS": "Best: Brkeen Chevap (+0.40); Worst: Medina (+0.00); Freq: Cairo City x4",
         "KaVeron": "Best: Little Trouble (-0.30); Worst: Brkeen Chevap (-0.47); Freq: Cairo City x2"
+      },
+      "dq": {
+        "Overlord": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        },
+        "Bio-mechanoid": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        },
+        "Nics": {
+          "MapsPlayed": 1,
+          "Wins": 0,
+          "Losses": 1
+        }
       }
     }
   }
