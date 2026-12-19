@@ -15,7 +15,7 @@ const periodMarkup=r=>`<span class="period-start">${esc(r.from.slice(8)+' '+mont
 let manifest,game='BFE',index=0,view='simple',sort='Points',direction=-1,rows=[],meta,base=[],loadId=0;
 let profiles=new Map();
 const cache=new Map();
-async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=guide1').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
+async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=period2').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
 function stateURL(){const p=new URLSearchParams({game,release:manifest.games[game][index].id,view,lang});history.replaceState(null,'','?'+p+(location.hash.startsWith('#game=')?'':location.hash))}
 function readURL(){const p=new URLSearchParams(location.hash.startsWith('#game=')?location.hash.slice(1):location.search);lang=p.get('lang')==='ru'?'ru':'en';applyLanguage(lang);game=p.get('game')==='TSE'?'TSE':'BFE';const list=manifest.games[game],id=p.get('release')||'';
  // Old links identify the current release by its end date.
@@ -36,10 +36,16 @@ async function load(motion=null){
   if(request!==loadId)return;meta=metadata;base=previous.players;
   // The displayed breakdowns also feed the CSV and JSON downloads.
   const details=display[game]?.[release.id];
-  rows=rating.players.map(r=>({...r,advanced:{...r.advanced,
+  rows=rating.players.map(r=>{
+   const stats=details?.periodStats?.[r.name];
+   const matchDays=stats?Number(stats['Match Days']):r.matchDays;
+   const model=stats?{...r.model,ownMaps:Number(stats.Activity),resultScore:Number(stats['Result Score']),
+    ...(stats.Performance?{performance:Number(stats.Performance),confidence:parseFloat(stats.Confidence)/100}:{})}:r.model;
+   return {...r,matchDays,model,advanced:{...r.advanced,...stats,
    'Maps Stats':details?.mapStats?.[r.name]??r.advanced['Maps Stats'],
    'Format Stats':details?.formatStats?.[r.name]??r.advanced['Format Stats']
-  }}));
+  }};
+  });
   profiles=compareProfiles(rows,r=>{
    const prestige=r.historicalSeedPoints??r.raw?.prestige;
    return {...r.advanced,'Match Days':r.matchDays??r.advanced?.['Match Days'],
@@ -47,7 +53,7 @@ async function load(motion=null){
   });
   const snapshot=$('json-download');
   if(snapshot.href.startsWith('blob:'))URL.revokeObjectURL(snapshot.href);
-  snapshot.href=URL.createObjectURL(new Blob([JSON.stringify({...rating,players:rows},null,2)],{type:'application/json'}));
+  snapshot.href=URL.createObjectURL(new Blob([JSON.stringify({...rating,period:{from:release.from,to:release.to},players:rows},null,2)],{type:'application/json'}));
   snapshot.download='ranking.json';
   document.title=`${game} · ${period(release)} | Serious Sam Tournaments`;
   $('status').textContent='';$('rating-table').hidden=false;stateURL();render();renderDocs(meta,lang);releaseSummary();if(motion){animateRows(motion.rows);if(picker.hidden)animateWheel(motion.wheel,motion.direction)}
@@ -130,7 +136,7 @@ $('download').onclick=event=>{
 window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#game=')){readURL();load()}});
 function releaseDetails(r,i){
  const d=display[game]?.[r.id]||{};
- const title=d.number===0?'':t('release')+' №'+(d.number??i+1);
+ const title=d.number===0?(lang==='ru'?'Предвыпуск №0':'Pre-release №0'):t('release')+' №'+(d.number??i+1);
  return [title,d.labels?.[lang]||d.label,d.events?.[lang]||d.weekends].filter(Boolean).join(' · ');
 }
 const picker=$('period-options'),trigger=$('period-toggle');
@@ -193,9 +199,15 @@ function stopPeriodMotion(){
  document.querySelectorAll('.release-center,.months').forEach(el=>el.getAnimations().forEach(a=>a.cancel()));
 }
 window.addEventListener('resize',()=>{stopPeriodMotion();if(!picker.hidden)fitPicker()});
+function releaseCount(n,key){
+ if(lang!=='ru')return n+' '+t(key);
+ const plural=new Intl.PluralRules('ru').select(n);
+ const forms=key==='matches'?{one:'матч',few:'матча',many:'матчей'}:{one:'игрок',few:'игрока',many:'игроков'};
+ return n+' '+forms[plural];
+}
 function releaseSummary(){
  const r=manifest.games[game][index],d=display[game]?.[r.id]||{};
- $('release-kind').textContent=[releaseDetails(r,index),d.matches!=null?d.matches+' '+t('matches'):null,rows.length+' '+t('players')].filter(Boolean).join(' · ');
+ $('release-kind').textContent=[releaseDetails(r,index),d.matches!=null?releaseCount(d.matches,'matches'):null,releaseCount(rows.length,'players')].filter(Boolean).join(' · ');
  renderPeriods();
 }
 

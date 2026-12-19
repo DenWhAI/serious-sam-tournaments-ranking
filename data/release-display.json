@@ -251,12 +251,12 @@
       "number": 0,
       "matches": 15,
       "labels": {
-        "ru": "Предвыпуск 2025",
-        "en": "2025 Preliminary Release"
+        "en": "2025 before the start of SW",
+        "ru": "2025 перед началом SW"
       },
       "events": {
-        "en": "19 Oct – 09 Nov",
-        "ru": "19.10–09.11"
+        "en": "Royal Rumble — 6th Anniversary",
+        "ru": "Royal Rumble — 6th Anniversary"
       },
       "formatStats": {
         "Supersniper98": "Best: Duel (+0.05); Worst: Team (-0.21); Freq: Duel x2",
@@ -291,50 +291,198 @@
     },
     "2025-12-31-1940-december": {
       "number": 1,
-      "matches": 23,
+      "matches": 38,
       "labels": {
-        "ru": "2025",
-        "en": "2025"
+        "en": "2025",
+        "ru": "2025"
       },
       "events": {
-        "en": "15 Nov – 28 Dec",
-        "ru": "15.11–28.12"
+        "en": "Royal Rumble — SW 147 — SW 153",
+        "ru": "Royal Rumble — SW 147 — SW 153"
       },
       "formatStats": {
         "Clow": "Best: Duel (+0.62); Worst: Team (+0.36); Freq: Duel x6",
-        "Supersniper98": "Best: Duel (+0.02); Worst: Team (-0.21); Freq: Elimination x3",
-        "Kleer": "Best: Duel (-0.25); Worst: Duel (-0.25); Freq: Duel x4",
-        "Fora": "Best: Rumble (-0.11); Worst: Duel (-0.57); Freq: Team x4",
-        "TaWRe": "Best: Duel (+0.11); Worst: Duel (+0.11); Freq: Duel x1",
-        "Chlorozom": "Best: Rumble (+0.16); Worst: Team (-0.03); Freq: Elimination x3",
-        "Rukimichimoshi": "Best: Team (+0.08); Worst: Rumble (-0.07); Freq: Team x4",
-        "PACUL": "Best: Team (-0.29); Worst: Duel (-0.85); Freq: Team x2",
-        "TAHK": "Best: Team (+0.10); Worst: Team (+0.10); Freq: Team x3",
-        "KANE": "Best: Team (+0.01); Worst: Team (+0.01); Freq: Team x2",
-        "Denger": "Best: Team (+0.16); Worst: Duel (-0.11); Freq: Elimination x3",
-        "Unreal": "—",
-        "LIKBEZ": "Best: Team (+0.05); Worst: Team (+0.05); Freq: Team x2",
-        "Krieger": "Best: Elimination (+0.18); Worst: Elimination (+0.18); Freq: Elimination x2",
+        "Supersniper98": "Best: Duel (+0.02); Worst: Team (-0.19); Freq: Team x5",
+        "Kleer": "Best: CTF (+0.01); Worst: Duel (-0.23); Freq: Duel x6",
+        "Fora": "Best: CTF (+0.01); Worst: Duel (-0.45); Freq: Elimination x4",
+        "TaWRe": "Best: Duel (+0.09); Worst: Multi (+0.04); Freq: Duel x6",
+        "Chlorozom": "Best: Rumble (+0.16); Worst: Team (-0.04); Freq: Team x5",
+        "Rukimichimoshi": "Best: Team (+0.09); Worst: Rumble (-0.07); Freq: Team x4",
+        "PACUL": "Best: CTF (-0.02); Worst: Rumble (-0.63); Freq: Duel x5",
+        "TAHK": "Best: Team (+0.10); Worst: CTF (+0.01); Freq: Team x4",
+        "KANE": "Best: Team (+0.02); Worst: Elimination (-0.01); Freq: Team x3",
+        "Denger": "Best: Team (+0.14); Worst: Duel (-0.11); Freq: Elimination x3",
+        "Unreal": "Best: Team (+0.10); Worst: CTF (+0.02); Freq: Team x1",
+        "LIKBEZ": "Best: Multi (+0.07); Worst: Duel (0.00); Freq: Team x2",
+        "Krieger": "Best: Elimination (+0.13); Worst: CTF (+0.02); Freq: Elimination x4",
         "Almol": "Best: Duel (+0.32); Worst: Team (+0.06); Freq: Duel x2",
         "Silver": "Best: Team (-0.03); Worst: Duel (-0.32); Freq: Team x2"
       },
       "mapStats": {
         "Clow": "Best: Fortress (+0.83); Worst: Medieval rage (+0.26); Freq: Lost Tomb x3",
-        "Supersniper98": "Best: Hole (0.00); Worst: Jump Over (-0.20); Freq: Lost Tomb x3",
-        "Kleer": "Best: Medieval rage (-0.12); Worst: Fortress (-0.82); Freq: Medieval rage x2",
-        "Fora": "Best: Royal Purgatory (-0.11); Worst: Sun Palace (-0.56); Freq: Lost Tomb x2",
-        "TaWRe": "Best: Lost Tomb (+0.11); Worst: Lost Tomb (+0.11); Freq: Lost Tomb x1",
-        "Chlorozom": "Best: Hole (+0.18); Worst: Lost Tomb (-0.08); Freq: Royal Purgatory x2",
-        "Rukimichimoshi": "Best: Fronto (+0.24); Worst: Sun Palace (-0.07); Freq: Jump Over x2",
-        "PACUL": "Best: Fronto (-0.32); Worst: Fortress (-0.85); Freq: Lost Tomb x2",
-        "TAHK": "Best: Lost Tomb (+0.17); Worst: Hoodlums Backyard (+0.06); Freq: Lost Tomb x1",
-        "KANE": "Best: Lost Tomb (+0.14); Worst: Hoodlums Backyard (-0.09); Freq: Lost Tomb x1",
+        "Supersniper98": "Best: Brkeen Chevap (+0.10); Worst: Jump Over (-0.20); Freq: Lost Tomb x3",
+        "Kleer": "Best: Sun Palace (+0.15); Worst: Fortress (-0.82); Freq: Medieval rage x2",
+        "Fora": "Best: Forest Run (+0.01); Worst: Sun Palace (-0.56); Freq: Royal Purgatory x3",
+        "TaWRe": "Best: Lost Tomb (+0.12); Worst: Fronto (-0.04); Freq: Lost Tomb x3",
+        "Chlorozom": "Best: Hole (+0.18); Worst: Little Trouble (-0.09); Freq: Royal Purgatory x2",
+        "Rukimichimoshi": "Best: Fronto (+0.16); Worst: Sun Palace (-0.07); Freq: Fronto x2",
+        "PACUL": "Best: Little Trouble (+0.00); Worst: Fortress (-0.85); Freq: Royal Purgatory x3",
+        "TAHK": "Best: Lost Tomb (+0.18); Worst: Forest Run (+0.01); Freq: Lost Tomb x1",
+        "KANE": "Best: Lost Tomb (+0.11); Worst: Hoodlums Backyard (-0.09); Freq: Lost Tomb x2",
         "Denger": "Best: Hole (+0.21); Worst: Lost Tomb (-0.03); Freq: Lost Tomb x2",
-        "Unreal": "—",
-        "LIKBEZ": "Best: Lost Tomb (+0.19); Worst: Hoodlums Backyard (-0.06); Freq: Lost Tomb x1",
-        "Krieger": "Best: Jump Over (+0.25); Worst: Hole (+0.13); Freq: Jump Over x1",
+        "Unreal": "Best: Little Trouble (+0.10); Worst: Forest Run (+0.02); Freq: Little Trouble x1",
+        "LIKBEZ": "Best: Lost Tomb (+0.16); Worst: Hoodlums Backyard (-0.05); Freq: Lost Tomb x2",
+        "Krieger": "Best: Jump Over (+0.25); Worst: Forest Run (+0.02); Freq: Jump Over x1",
         "Almol": "Best: Sun Palace (+0.28); Worst: Hoodlums Backyard (+0.09); Freq: Medieval rage x2",
         "Silver": "Best: Jump Over (-0.03); Worst: Medieval rage (-0.35); Freq: Sun Palace x2"
+      },
+      "periodStats": {
+        "Clow": {
+          "Activity": "11",
+          "Match Days": "6",
+          "Result Score": "72.59",
+          "Opponent Strength": "1191.63",
+          "Map Score": "92.27",
+          "Format Score": "62.21",
+          "Recency": "0.79"
+        },
+        "Supersniper98": {
+          "Activity": "14",
+          "Match Days": "9",
+          "Result Score": "52.70",
+          "Opponent Strength": "916.56",
+          "Map Score": "91.78",
+          "Format Score": "44.19",
+          "Recency": "0.76"
+        },
+        "Kleer": {
+          "Activity": "8",
+          "Match Days": "4",
+          "Result Score": "43.23",
+          "Opponent Strength": "1782.27",
+          "Map Score": "87.41",
+          "Format Score": "54.69",
+          "Recency": "0.66"
+        },
+        "Fora": {
+          "Activity": "14",
+          "Match Days": "8",
+          "Result Score": "41.86",
+          "Opponent Strength": "1299.15",
+          "Map Score": "86.79",
+          "Format Score": "39.70",
+          "Recency": "0.74"
+        },
+        "TaWRe": {
+          "Activity": "7",
+          "Match Days": "3",
+          "Result Score": "77.09",
+          "Opponent Strength": "1231.54",
+          "Map Score": "100.35",
+          "Format Score": "68.18",
+          "Recency": "0.63"
+        },
+        "Chlorozom": {
+          "Activity": "10",
+          "Match Days": "8",
+          "Result Score": "61.33",
+          "Opponent Strength": "986.52",
+          "Map Score": "86.59",
+          "Format Score": "37.42",
+          "Recency": "0.81"
+        },
+        "PACUL": {
+          "Activity": "12",
+          "Match Days": "7",
+          "Result Score": "41.14",
+          "Opponent Strength": "1383.22",
+          "Map Score": "88.94",
+          "Format Score": "42.97",
+          "Recency": "0.73"
+        },
+        "Rukimichimoshi": {
+          "Activity": "12",
+          "Match Days": "6",
+          "Result Score": "39.48",
+          "Opponent Strength": "1242.31",
+          "Map Score": "84.91",
+          "Format Score": "43.55",
+          "Recency": "0.78"
+        },
+        "TAHK": {
+          "Activity": "5",
+          "Match Days": "5",
+          "Result Score": "45.65",
+          "Opponent Strength": "1453.81",
+          "Map Score": "91.14",
+          "Format Score": "42.85",
+          "Recency": "0.75"
+        },
+        "KANE": {
+          "Activity": "5",
+          "Match Days": "4",
+          "Result Score": "47.89",
+          "Opponent Strength": "1062.23",
+          "Map Score": "99.41",
+          "Format Score": "44.92",
+          "Recency": "0.69"
+        },
+        "Denger": {
+          "Activity": "7",
+          "Match Days": "5",
+          "Result Score": "35.69",
+          "Opponent Strength": "1377.78",
+          "Map Score": "82.12",
+          "Format Score": "37.43",
+          "Recency": "0.82"
+        },
+        "Unreal": {
+          "Activity": "2",
+          "Match Days": "2",
+          "Result Score": "48.52",
+          "Opponent Strength": "1468.54",
+          "Map Score": "68.80",
+          "Format Score": "33.29",
+          "Recency": "0.62",
+          "Performance": "789.36",
+          "Confidence": "8.76%"
+        },
+        "LIKBEZ": {
+          "Activity": "6",
+          "Match Days": "4",
+          "Result Score": "29.41",
+          "Opponent Strength": "1154.59",
+          "Map Score": "99.29",
+          "Format Score": "42.71",
+          "Recency": "0.66"
+        },
+        "Krieger": {
+          "Activity": "5",
+          "Match Days": "3",
+          "Result Score": "44.49",
+          "Opponent Strength": "1159.67",
+          "Map Score": "80.33",
+          "Format Score": "31.09",
+          "Recency": "0.77"
+        },
+        "Almol": {
+          "Activity": "4",
+          "Match Days": "3",
+          "Result Score": "65.29",
+          "Opponent Strength": "825.31",
+          "Map Score": "121.22",
+          "Format Score": "69.33",
+          "Recency": "0.91"
+        },
+        "Silver": {
+          "Activity": "5",
+          "Match Days": "3",
+          "Result Score": "19.77",
+          "Opponent Strength": "1182.98",
+          "Map Score": "88.99",
+          "Format Score": "51.45",
+          "Recency": "0.80"
+        }
       }
     },
     "2026-07-01-1940-0726": {
@@ -405,10 +553,6 @@
         "en": "Only Summer Tournament 2026",
         "ru": "Только Летний Турнир 2026"
       },
-      "events": {
-        "ru": "19.07–30.08",
-        "en": "19 Jul – 30 Aug"
-      },
       "formatStats": {
         "Clow": "Best: Duel (+0.02); Worst: Duel (+0.02); Freq: Duel x4",
         "TaWRe": "Best: Duel (+0.04); Worst: Duel (+0.04); Freq: Duel x7",
@@ -442,8 +586,8 @@
       "number": 4,
       "matches": 43,
       "labels": {
-        "en": "1st release after Summer Tournament 2026",
-        "ru": "1-й выпуск после Летнего Турнира 2026"
+        "en": "2026 after the Summer Tournament",
+        "ru": "2026 после Летнего Турнира"
       },
       "weekends": "SW 172 — SW 179",
       "formatStats": {
@@ -481,12 +625,12 @@
       "number": 5,
       "matches": 55,
       "labels": {
-        "en": "2nd release after Summer Tournament 2026",
-        "ru": "2-й выпуск после Летнего Турнира 2026"
+        "en": "2026 after the Summer Tournament",
+        "ru": "2026 после Летнего Турнира"
       },
       "events": {
-        "en": "SW 172 — SW 181 · Seven Years Anniversary",
-        "ru": "SW 172 — SW 181 · Семилетие турниров"
+        "en": "SW 172 — 7th Anniversary — SW 181",
+        "ru": "SW 172 — 7th Anniversary — SW 181"
       },
       "formatStats": {
         "Clow": "Best: Frag-Limited (+0.03); Worst: Team (-0.12); Freq: Duel x16",
@@ -813,12 +957,12 @@
       "number": 0,
       "matches": 29,
       "labels": {
-        "ru": "Предвыпуск 2025",
-        "en": "2025 Preliminary Release"
+        "en": "2025 before the start of SW",
+        "ru": "2025 перед началом SW"
       },
       "events": {
-        "en": "30 Aug – 08 Nov",
-        "ru": "30.08–08.11"
+        "en": "Royal Rumble — 6th Anniversary",
+        "ru": "Royal Rumble — 6th Anniversary"
       },
       "formatStats": {
         "Kleer": "Best: Duel (+0.05); Worst: Duel (+0.05); Freq: Duel x4",
@@ -877,72 +1021,72 @@
     },
     "2025-12-31-1940-december": {
       "number": 1,
-      "matches": 42,
+      "matches": 71,
       "labels": {
-        "ru": "2025",
-        "en": "2025"
+        "en": "2025",
+        "ru": "2025"
       },
       "events": {
-        "en": "16 Nov – 28 Dec",
-        "ru": "16.11–28.12"
+        "en": "Royal Rumble — SW 147 — SW 153",
+        "ru": "Royal Rumble — SW 147 — SW 153"
       },
       "formatStats": {
-        "Kleer": "Best: Duel (+0.07); Worst: Duel (+0.07); Freq: Duel x7",
-        "KANE": "Best: Duel (-0.03); Worst: Team (-0.06); Freq: Duel x12",
-        "Denger": "Best: Duel (+0.03); Worst: Elimination (-0.13); Freq: Duel x5",
-        "TaWRe": "Best: Duel (-0.17); Worst: Duel (-0.17); Freq: Duel x1",
-        "LIKBEZ": "Best: Duel (+0.02); Worst: Team (-0.08); Freq: Duel x11",
-        "Krieger": "Best: Elimination (-0.15); Worst: Duel (-0.16); Freq: Duel x5",
-        "Rukimichimoshi": "Best: Duel (+0.12); Worst: Duel (+0.12); Freq: Duel x1",
-        "TAHK": "Best: Duel (+0.11); Worst: Team (-0.03); Freq: Team x9",
+        "Kleer": "Best: Duel (+0.07); Worst: Duel (+0.07); Freq: Duel x11",
+        "KANE": "Best: Elimination (-0.01); Worst: Team (-0.06); Freq: Duel x15",
+        "Denger": "Best: Duel (+0.01); Worst: Elimination (-0.13); Freq: Duel x7",
+        "TaWRe": "Best: Multi (0.00); Worst: Duel (-0.03); Freq: Duel x5",
+        "LIKBEZ": "Best: Duel (+0.00); Worst: Team (-0.08); Freq: Duel x13",
+        "Krieger": "Best: Multi (+0.00); Worst: Elimination (-0.15); Freq: Duel x10",
+        "Rukimichimoshi": "Best: Duel (+0.07); Worst: Multi (+0.02); Freq: Duel x2",
+        "TAHK": "Best: Duel (+0.07); Worst: Team (-0.03); Freq: Team x9",
         "Supersniper98": "Best: Duel (+0.31); Worst: Elimination (+0.13); Freq: Team x4",
-        "Almol": "Best: Duel (+0.36); Worst: Team (-0.12); Freq: Team x4",
+        "Almol": "Best: Duel (+0.36); Worst: Team (-0.13); Freq: Team x4",
         "Chlorozom": "Best: Elimination (+0.23); Worst: Duel (-0.31); Freq: Team x4",
-        "Fora": "Best: Elimination (-0.16); Worst: Elimination (-0.16); Freq: Elimination x1",
-        "Kayden": "—",
-        "Solomon": "Best: Multi (+0.04); Worst: Team (-0.13); Freq: Team x4",
-        "Rokunin": "Best: Team (-0.20); Worst: Duel (-0.36); Freq: Duel x2",
-        "Baltica": "Best: Team (-0.01); Worst: Multi (-0.09); Freq: Team x1",
-        "Bio-mechanoid": "—",
-        "Kitten": "Best: Team (+0.14); Worst: Team (+0.14); Freq: Team x3",
-        "Kostyan": "Best: Team (-0.02); Worst: Team (-0.02); Freq: Team x1",
-        "Cofein": "Best: Team (+0.03); Worst: Team (+0.03); Freq: Team x1",
-        "dragonfly.lover": "—",
-        "Mr.Chocolate": "Best: Team (+0.16); Worst: Team (+0.16); Freq: Team x4",
-        "Пчюлень": "—",
-        "Snake-Eyed": "Best: Team (+0.09); Worst: Team (+0.09); Freq: Team x1",
-        "youramayor": "—",
-        "semen": "—",
-        "JonyGrey": "—"
+        "Fora": "Best: Elimination (-0.08); Worst: Elimination (-0.08); Freq: Elimination x2",
+        "Kayden": "Best: Multi (+0.01); Worst: Multi (+0.01); Freq: Multi x3",
+        "Solomon": "Best: Multi (+0.02); Worst: Team (-0.13); Freq: Multi x4",
+        "Rokunin": "Best: Multi (+0.00); Worst: Duel (-0.36); Freq: Multi x3",
+        "Baltica": "Best: Team (-0.01); Worst: Multi (-0.06); Freq: Multi x3",
+        "Bio-mechanoid": "Best: Team (-0.01); Worst: Multi (-0.02); Freq: Team x3",
+        "Kitten": "Best: Team (+0.09); Worst: War Games (-0.06); Freq: Team x6",
+        "Kostyan": "Best: Multi (+0.01); Worst: Team (-0.02); Freq: Multi x1",
+        "Cofein": "Best: Team (-0.01); Worst: War Games (-0.05); Freq: Team x4",
+        "dragonfly.lover": "Best: War Games (+0.05); Worst: Team (+0.02); Freq: Team x3",
+        "Mr.Chocolate": "Best: Team (+0.16); Worst: War Games (-0.05); Freq: Team x4",
+        "Пчюлень": "Best: War Games (+0.15); Worst: War Games (+0.15); Freq: War Games x1",
+        "Snake-Eyed": "Best: Team (+0.09); Worst: War Games (+0.09); Freq: Team x1",
+        "youramayor": "Best: Multi (+0.03); Worst: Multi (+0.03); Freq: Multi x1",
+        "semen": "Best: War Games (+0.02); Worst: War Games (+0.02); Freq: War Games x1",
+        "JonyGrey": "Best: War Games (-0.01); Worst: War Games (-0.01); Freq: War Games x1"
       },
       "mapStats": {
-        "Kleer": "Best: Shotty Trouble (+0.36); Worst: Fiaca (-0.09); Freq: Unfinished Complex x2",
-        "KANE": "Best: Little Trouble (+0.21); Worst: Slumoner (-0.26); Freq: Cairo City x4",
-        "Denger": "Best: Fiaca (+0.08); Worst: Unfinished Complex (-0.15); Freq: Cairo City x4",
-        "TaWRe": "Best: Cairo City (-0.17); Worst: Cairo City (-0.17); Freq: Cairo City x1",
+        "Kleer": "Best: Shotty Trouble (+0.36); Worst: Fiaca (-0.03); Freq: Unfinished Complex x2",
+        "KANE": "Best: Little Trouble (+0.21); Worst: Slumoner (-0.24); Freq: Cairo City x6",
+        "Denger": "Best: Fiaca (+0.09); Worst: Medina (-0.21); Freq: Cairo City x4",
+        "TaWRe": "Best: Medina (+0.21); Worst: Cairo City (-0.10); Freq: Slumoner x2",
         "LIKBEZ": "Best: Yards of Death (+0.33); Worst: Little Trouble (-0.21); Freq: Tomb of Nefretari x4",
-        "Krieger": "Best: Unfinished Complex (-0.07); Worst: Shotty Trouble (-0.36); Freq: Cairo City x2",
-        "Rukimichimoshi": "Best: Brkeen Chevap (+0.12); Worst: Brkeen Chevap (+0.12); Freq: Brkeen Chevap x1",
+        "Krieger": "Best: Little Trouble (+0.10); Worst: Shotty Trouble (-0.36); Freq: Cairo City x3",
+        "Rukimichimoshi": "Best: Brkeen Chevap (+0.12); Worst: Yards of Death (-0.11); Freq: Brkeen Chevap x1",
         "TAHK": "Best: Shotty Trouble (+0.14); Worst: Yards of Death (-0.20); Freq: Unfinished Complex x3",
         "Supersniper98": "Best: Brkeen Chevap (+0.31); Worst: Yards of Death (+0.12); Freq: Unfinished Complex x2",
-        "Almol": "Best: Slumoner (+0.19); Worst: Unfinished Complex (-0.16); Freq: Slumoner x2",
+        "Almol": "Best: Slumoner (+0.19); Worst: Unfinished Complex (-0.17); Freq: Slumoner x2",
         "Chlorozom": "Best: Cairo City (+0.26); Worst: Brkeen Chevap (-0.31); Freq: Cairo City x2",
-        "Fora": "Best: Yards of Death (-0.16); Worst: Yards of Death (-0.16); Freq: Yards of Death x1",
-        "Kayden": "—",
+        "Fora": "Best: Cairo City (+0.01); Worst: Yards of Death (-0.16); Freq: Cairo City x1",
+        "Kayden": "Best: Oasis (+0.01); Worst: Cairo Trouble (+0.00); Freq: Oasis x1",
         "Solomon": "Best: Tomb of Nefretari (+0.04); Worst: Cairo City (-0.17); Freq: Shotty Trouble x2",
-        "Rokunin": "Best: Shotty Trouble (-0.20); Worst: Yards of Death (-0.41); Freq: Shotty Trouble x1",
-        "Baltica": "Best: Little Trouble (-0.01); Worst: Tomb of Nefretari (-0.09); Freq: Little Trouble x1",
-        "Bio-mechanoid": "—",
-        "Kitten": "Best: Shotty Trouble (+0.14); Worst: Cairo City (+0.14); Freq: Shotty Trouble x2",
-        "Kostyan": "Best: Little Trouble (-0.02); Worst: Little Trouble (-0.02); Freq: Little Trouble x1",
-        "Cofein": "Best: Little Trouble (+0.03); Worst: Little Trouble (+0.03); Freq: Little Trouble x1",
-        "dragonfly.lover": "—",
-        "Mr.Chocolate": "Best: Cairo City (+0.21); Worst: Little Trouble (+0.05); Freq: Shotty Trouble x2",
-        "Пчюлень": "—",
-        "Snake-Eyed": "Best: Shotty Trouble (+0.09); Worst: Shotty Trouble (+0.09); Freq: Shotty Trouble x1",
-        "youramayor": "—",
-        "semen": "—",
-        "JonyGrey": "—"
+        "Rokunin": "Best: Cairo Trouble (+0.00); Worst: Yards of Death (-0.40); Freq: Cairo Trouble x1",
+        "Baltica": "Best: Cairo Trouble (+0.00); Worst: Tomb of Nefretari (-0.09); Freq: Cairo Trouble x1",
+        "Bio-mechanoid": "Best: Brkeen Chevap (-0.01); Worst: Little Trouble (-0.03); Freq: Brkeen Chevap x1",
+        "Kitten": "Best: Shotty Trouble (+0.13); Worst: Oasis (-0.02); Freq: Shotty Trouble x3",
+        "Kostyan": "Best: Oasis (+0.01); Worst: Little Trouble (-0.02); Freq: Oasis x1",
+        "Cofein": "Best: Little Trouble (+0.01); Worst: Yards of Death (-0.09); Freq: Little Trouble x3",
+        "dragonfly.lover": "Best: Brkeen Chevap (+0.05); Worst: Little Trouble (+0.01); Freq: Brkeen Chevap x2",
+        "Mr.Chocolate": "Best: Cairo City (+0.21); Worst: Brkeen Chevap (-0.08); Freq: Shotty Trouble x2",
+        "Пчюлень": "Best: Cairo City (+0.15); Worst: Cairo City (+0.15); Freq: Cairo City x1",
+        "Snake-Eyed": "Best: Shotty Trouble (+0.09); Worst: Yards of Death (+0.09); Freq: Shotty Trouble x1",
+        "youramayor": "Best: Oasis (+0.03); Worst: Oasis (+0.03); Freq: Oasis x1",
+        "semen": "Best: Medina (+0.02); Worst: Medina (+0.02); Freq: Medina x1",
+        "JonyGrey": "Best: Fiaca (-0.01); Worst: Fiaca (-0.01); Freq: Fiaca x1"
       },
       "dq": {
         "Solomon": {
@@ -969,6 +1113,265 @@
           "MapsPlayed": 1,
           "Wins": 0,
           "Losses": 1
+        }
+      },
+      "periodStats": {
+        "Kleer": {
+          "Activity": "11",
+          "Match Days": "5",
+          "Result Score": "70.20",
+          "Opponent Strength": "1591.89",
+          "Map Score": "99.77",
+          "Format Score": "100.00",
+          "Recency": "0.87"
+        },
+        "KANE": {
+          "Activity": "25",
+          "Match Days": "11",
+          "Result Score": "53.53",
+          "Opponent Strength": "1457.99",
+          "Map Score": "90.88",
+          "Format Score": "66.50",
+          "Recency": "0.86"
+        },
+        "Denger": {
+          "Activity": "16",
+          "Match Days": "9",
+          "Result Score": "47.95",
+          "Opponent Strength": "1636.72",
+          "Map Score": "90.01",
+          "Format Score": "54.97",
+          "Recency": "0.86"
+        },
+        "TaWRe": {
+          "Activity": "6",
+          "Match Days": "4",
+          "Result Score": "45.41",
+          "Opponent Strength": "1939.32",
+          "Map Score": "83.40",
+          "Format Score": "61.82",
+          "Recency": "0.81"
+        },
+        "LIKBEZ": {
+          "Activity": "22",
+          "Match Days": "10",
+          "Result Score": "50.03",
+          "Opponent Strength": "1533.64",
+          "Map Score": "92.27",
+          "Format Score": "66.46",
+          "Recency": "0.88"
+        },
+        "Krieger": {
+          "Activity": "14",
+          "Match Days": "8",
+          "Result Score": "37.96",
+          "Opponent Strength": "1688.75",
+          "Map Score": "86.93",
+          "Format Score": "60.54",
+          "Recency": "0.84"
+        },
+        "Rukimichimoshi": {
+          "Activity": "3",
+          "Match Days": "3",
+          "Result Score": "35.13",
+          "Opponent Strength": "1577.54",
+          "Map Score": "80.87",
+          "Format Score": "47.50",
+          "Recency": "0.81"
+        },
+        "TAHK": {
+          "Activity": "14",
+          "Match Days": "9",
+          "Result Score": "45.21",
+          "Opponent Strength": "1541.58",
+          "Map Score": "87.53",
+          "Format Score": "52.87",
+          "Recency": "0.86"
+        },
+        "Supersniper98": {
+          "Activity": "7",
+          "Match Days": "4",
+          "Result Score": "54.05",
+          "Opponent Strength": "1201.85",
+          "Map Score": "94.46",
+          "Format Score": "49.50",
+          "Recency": "0.96"
+        },
+        "Almol": {
+          "Activity": "9",
+          "Match Days": "7",
+          "Result Score": "68.08",
+          "Opponent Strength": "634.28",
+          "Map Score": "88.36",
+          "Format Score": "51.73",
+          "Recency": "0.88"
+        },
+        "Chlorozom": {
+          "Activity": "7",
+          "Match Days": "4",
+          "Result Score": "38.04",
+          "Opponent Strength": "1267.66",
+          "Map Score": "94.46",
+          "Format Score": "49.50",
+          "Recency": "0.96"
+        },
+        "Fora": {
+          "Activity": "2",
+          "Match Days": "2",
+          "Result Score": "38.87",
+          "Opponent Strength": "1414.71",
+          "Map Score": "89.33",
+          "Format Score": "38.33",
+          "Recency": "0.91"
+        },
+        "Kayden": {
+          "Activity": "3",
+          "Match Days": "3",
+          "Result Score": "55.84",
+          "Opponent Strength": "437.29",
+          "Map Score": "82.16",
+          "Format Score": "40.27",
+          "Recency": "0.76",
+          "Performance": "433.51",
+          "Confidence": "11.41%"
+        },
+        "Solomon": {
+          "Activity": "8",
+          "Match Days": "7",
+          "Result Score": "57.25",
+          "Opponent Strength": "292.75",
+          "Map Score": "90.60",
+          "Format Score": "45.94",
+          "Recency": "0.86"
+        },
+        "Rokunin": {
+          "Activity": "6",
+          "Match Days": "5",
+          "Result Score": "28.82",
+          "Opponent Strength": "457.55",
+          "Map Score": "85.37",
+          "Format Score": "49.78",
+          "Recency": "0.82"
+        },
+        "Baltica": {
+          "Activity": "4",
+          "Match Days": "4",
+          "Result Score": "44.94",
+          "Opponent Strength": "422.84",
+          "Map Score": "88.68",
+          "Format Score": "42.05",
+          "Recency": "0.83"
+        },
+        "Bio-mechanoid": {
+          "Activity": "4",
+          "Match Days": "2",
+          "Result Score": "56.96",
+          "Opponent Strength": "56.26",
+          "Map Score": "87.80",
+          "Format Score": "47.33",
+          "Recency": "0.71",
+          "Performance": "36.43",
+          "Confidence": "12.98%"
+        },
+        "Kitten": {
+          "Activity": "10",
+          "Match Days": "5",
+          "Result Score": "51.06",
+          "Opponent Strength": "114.18",
+          "Map Score": "92.61",
+          "Format Score": "44.99",
+          "Recency": "0.79"
+        },
+        "Kostyan": {
+          "Activity": "3",
+          "Match Days": "3",
+          "Result Score": "36.97",
+          "Opponent Strength": "122.12",
+          "Map Score": "77.76",
+          "Format Score": "38.53",
+          "Recency": "0.74"
+        },
+        "Cofein": {
+          "Activity": "7",
+          "Match Days": "3",
+          "Result Score": "47.19",
+          "Opponent Strength": "97.53",
+          "Map Score": "93.60",
+          "Format Score": "46.34",
+          "Recency": "0.80"
+        },
+        "dragonfly.lover": {
+          "Activity": "5",
+          "Match Days": "2",
+          "Result Score": "44.90",
+          "Opponent Strength": "60.20",
+          "Map Score": "100.01",
+          "Format Score": "47.98",
+          "Recency": "0.77",
+          "Performance": "32.39",
+          "Confidence": "17.21%"
+        },
+        "Mr.Chocolate": {
+          "Activity": "8",
+          "Match Days": "5",
+          "Result Score": "50.57",
+          "Opponent Strength": "162.52",
+          "Map Score": "90.17",
+          "Format Score": "41.98",
+          "Recency": "0.82"
+        },
+        "Пчюлень": {
+          "Activity": "1",
+          "Match Days": "1",
+          "Result Score": "47.37",
+          "Opponent Strength": "61.66",
+          "Map Score": "99.00",
+          "Format Score": "41.08",
+          "Recency": "0.81",
+          "Performance": "24.03",
+          "Confidence": "4.40%"
+        },
+        "Snake-Eyed": {
+          "Activity": "2",
+          "Match Days": "2",
+          "Result Score": "36.24",
+          "Opponent Strength": "213.01",
+          "Map Score": "95.03",
+          "Format Score": "44.95",
+          "Recency": "0.92"
+        },
+        "youramayor": {
+          "Activity": "1",
+          "Match Days": "1",
+          "Result Score": "49.51",
+          "Opponent Strength": "60.65",
+          "Map Score": "70.40",
+          "Format Score": "37.33",
+          "Recency": "0.64",
+          "Performance": "23.96",
+          "Confidence": "2.63%"
+        },
+        "semen": {
+          "Activity": "1",
+          "Match Days": "1",
+          "Result Score": "23.08",
+          "Opponent Strength": "52.84",
+          "Map Score": "109.70",
+          "Format Score": "34.38",
+          "Recency": "0.81",
+          "Performance": "22.85",
+          "Confidence": "3.73%"
+        },
+        "JonyGrey": {
+          "Activity": "1",
+          "Match Days": "1",
+          "Result Score": "0.00",
+          "Opponent Strength": "52.84",
+          "Map Score": "94.50",
+          "Format Score": "31.04",
+          "Recency": "0.81",
+          "Performance": "8.71",
+          "Confidence": "2.19%"
         }
       }
     },
@@ -1063,10 +1466,6 @@
       "labels": {
         "en": "Only Summer Tournament 2026",
         "ru": "Только Летний Турнир 2026"
-      },
-      "events": {
-        "ru": "19.07–31.08",
-        "en": "19 Jul – 31 Aug"
       },
       "formatStats": {
         "TaWRe": "Best: Duel (-0.06); Worst: Duel (-0.06); Freq: Duel x7",
@@ -1164,8 +1563,8 @@
       "number": 4,
       "matches": 47,
       "labels": {
-        "en": "1st release after Summer Tournament 2026",
-        "ru": "1-й выпуск после Летнего Турнира 2026"
+        "en": "2026 after the Summer Tournament",
+        "ru": "2026 после Летнего Турнира"
       },
       "weekends": "SW 172 — SW 179",
       "formatStats": {
@@ -1242,12 +1641,12 @@
       "number": 5,
       "matches": 67,
       "labels": {
-        "en": "2nd release after Summer Tournament 2026",
-        "ru": "2-й выпуск после Летнего Турнира 2026"
+        "en": "2026 after the Summer Tournament",
+        "ru": "2026 после Летнего Турнира"
       },
       "events": {
-        "en": "SW 172 — SW 181 · Seven Years Anniversary",
-        "ru": "SW 172 — SW 181 · Семилетие турниров"
+        "en": "SW 172 — 7th Anniversary — SW 181",
+        "ru": "SW 172 — 7th Anniversary — SW 181"
       },
       "formatStats": {
         "LIKBEZ": "Best: War Games (0.00); Worst: Team (-0.15); Freq: Duel x7",
