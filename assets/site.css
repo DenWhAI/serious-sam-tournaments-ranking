@@ -105,7 +105,7 @@ th button[data-sort="PointsChange"]{font-size:10px;padding-left:3px;padding-righ
 header{gap:clamp(32px,6vw,100px)}
 .identity h1{white-space:normal;transform:none;width:100%;font-size:clamp(27px,8.25cqw,78px);line-height:1.1;overflow-wrap:anywhere;text-wrap:balance}
 .identity p,.section-heading,.chapter,.document-layout>*,.table-actions,.table-caption,.settings,.settings>*{min-width:0;overflow-wrap:anywhere}
-.identity #series{max-width:100%;margin-block:4px;vertical-align:middle}
+
 .settings{grid-template-columns:minmax(0,1fr);row-gap:9px}
 .settings select{max-width:100%;height:auto;min-height:45px}
 .view-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:auto}
