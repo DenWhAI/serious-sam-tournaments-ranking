@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "game": "TSE",
+  "id": "2026-12-06-1940-1226",
+  "period": {
+    "from": "2026-09-01",
+    "to": "2026-12-06"
+  },
+  "algorithmVersion": "19.40",
+  "historicalChain": true,
+  "preliminary": false,
+  "baseId": "2026-09-01-1940-0926",
+  "divisionCorrection": false
+}

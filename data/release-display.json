@@ -234,6 +234,42 @@
       },
       "matches": 43,
       "weekends": "SW 172 — SW 179"
+    },
+    "2025-11-09-1940-pre": {
+      "number": 0,
+      "matches": 15,
+      "labels": {
+        "ru": "Предвыпуск",
+        "en": "Preliminary"
+      }
+    },
+    "2025-12-31-1940-december": {
+      "number": 1,
+      "matches": 23,
+      "labels": {}
+    },
+    "2026-07-01-1940-0726": {
+      "number": 2,
+      "matches": 87,
+      "labels": {}
+    },
+    "2026-09-01-1940-0926": {
+      "number": 3,
+      "matches": 29,
+      "labels": {}
+    },
+    "2026-11-15-1940-1126": {
+      "number": 4,
+      "matches": 43,
+      "labels": {}
+    },
+    "2026-12-06-1940-1226": {
+      "number": 5,
+      "matches": 55,
+      "labels": {
+        "ru": "Весь период · Δ к №4",
+        "en": "Full period · Δ vs #4"
+      }
     }
   },
   "BFE": {
@@ -510,6 +546,42 @@
       },
       "matches": 47,
       "weekends": "SW 172 — SW 179"
+    },
+    "2025-11-09-1940-pre": {
+      "number": 0,
+      "matches": 29,
+      "labels": {
+        "ru": "Предвыпуск",
+        "en": "Preliminary"
+      }
+    },
+    "2025-12-31-1940-december": {
+      "number": 1,
+      "matches": 42,
+      "labels": {}
+    },
+    "2026-07-01-1940-0726": {
+      "number": 2,
+      "matches": 162,
+      "labels": {}
+    },
+    "2026-09-01-1940-0926": {
+      "number": 3,
+      "matches": 91,
+      "labels": {}
+    },
+    "2026-11-15-1940-1126": {
+      "number": 4,
+      "matches": 47,
+      "labels": {}
+    },
+    "2026-12-06-1940-1226": {
+      "number": 5,
+      "matches": 67,
+      "labels": {
+        "ru": "Весь период · Δ к №4",
+        "en": "Full period · Δ vs #4"
+      }
     }
   }
 }

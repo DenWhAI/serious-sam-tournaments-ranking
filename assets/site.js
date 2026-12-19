@@ -1,6 +1,6 @@
 import {captureRows,animateRows,captureWheel,animateWheel} from './motion.js';
-import { renderDocs } from './system.js?v=20261128-historical-chain';
-import {strings,applyLanguage} from './i18n.js?v=20261121-date-type';
+import { renderDocs } from './system.js?v=1940d';
+import {strings,applyLanguage} from './i18n.js?v=1940';
 import {compareProfiles} from './profile-metrics.js?v=20261121-profile-2';
 let lang='en',display={};
 
@@ -12,12 +12,12 @@ const delta=(n,empty='—')=>`<small class="rating-delta ${n==null||n===0?'delta
 const month=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',timeZone:'UTC'});
 const period=r=>`${r.from.slice(8)} ${month(r.from)} — ${r.to.slice(8)} ${month(r.to)} ${r.to.slice(0,4)}`;
 const periodMarkup=r=>`<span class="period-start">${esc(r.from.slice(8)+' '+month(r.from)+' — ')}</span><span class="period-end">${esc(r.to.slice(8)+' '+month(r.to)+' '+r.to.slice(0,4))}</span>`;
-let manifest,game='BFE',index=0,view='simple',sort='Points',direction=-1,rows=[],meta,base=[],loadId=0;
+let live,archive,manifest,game='BFE',index=0,view='simple',sort='Points',direction=-1,rows=[],meta,base=[],loadId=0;
 let profiles=new Map();
 const cache=new Map();
-async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=20261128-historical-chain').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
+async function json(url){if(!cache.has(url))cache.set(url,fetch(url+(url.includes('?')?'&':'?')+'build=1940').then(r=>{if(!r.ok)throw Error(`Could not load ${url} (${r.status})`);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)}
 function stateURL(){const p=new URLSearchParams({game,release:manifest.games[game][index].id,view,lang});history.replaceState(null,'','?'+p+(location.hash.startsWith('#game=')?'':location.hash))}
-function readURL(){const p=new URLSearchParams(location.hash.startsWith('#game=')?location.hash.slice(1):location.search);lang=p.get('lang')==='ru'?'ru':'en';applyLanguage(lang);game=p.get('game')==='TSE'?'TSE':'BFE';const list=manifest.games[game];const found=list.findIndex(r=>r.id===p.get('release')||r.aliases?.includes(p.get('release')));index=found>=0?found:list.length-1;view=p.get('view')==='advanced'?'advanced':'simple';}
+function readURL(){const p=new URLSearchParams(location.hash.startsWith('#game=')?location.hash.slice(1):location.search);lang=p.get('lang')==='ru'?'ru':'en';applyLanguage(lang);game=p.get('game')==='TSE'?'TSE':'BFE';manifest=archive.games[game].some(r=>r.id===p.get('release')||r.aliases?.includes(p.get('release')))?archive:live;$('series').value=manifest===archive?'archive':'live';const list=manifest.games[game];const found=list.findIndex(r=>r.id===p.get('release')||r.aliases?.includes(p.get('release')));index=found>=0?found:list.length-1;view=p.get('view')==='advanced'?'advanced':'simple';}
 async function load(motion=null){
  const request=++loadId;const list=manifest.games[game],release=list[index];
  document.documentElement.dataset.game=game;$('game').value=game;$('game-logo').src=`assets/logos/Serious${game}.png`;
@@ -29,7 +29,7 @@ async function load(motion=null){
 
  $('status').textContent=motion?'':t('loading');$('rating-table').hidden=!motion;
  try{
-  const [rating,metadata,previous]=await Promise.all([json(release.path+'/ranking.json'),json(release.path+'/meta.json'),index?json(list[index-1].path+'/ranking.json'):Promise.resolve({players:[]})]);
+  const [rating,metadata,previous]=await Promise.all([json(release.path+'/ranking.json'),json(release.path+'/meta.json'),index?json((list.find(r=>r.id===release.compareId)??list[index-1]).path+'/ranking.json'):Promise.resolve({players:[]})]);
   if(request!==loadId)return;rows=rating.players;meta=metadata;base=previous.players;
   profiles=compareProfiles(rows,r=>{
    const prestige=r.historicalSeedPoints??r.raw?.prestige;
@@ -81,11 +81,11 @@ function render(){
  const cols=Object.keys(rows[0]?.[view]||{}).filter(key=>key!=='Success Score');cols.splice(cols.indexOf('Points')+1,0,'PointsChange');if(!cols.includes(sort))sort='Points';
  $('rating-table').className=view==='advanced'?'advanced-table':'';
  $('download').href=manifest.games[game][index].path+'/'+view+'.csv';
- const th=document.querySelector('thead');th.innerHTML='<tr>'+cols.map(k=>`<th scope="col" aria-sort="${sort===k?(direction<0?'descending':'ascending'):'none'}"><button data-sort="${esc(k)}" title="${t('sort')} ${k==='PointsChange'?'Δ Points':esc(k)}"${k==='PointsChange'?' aria-label="Δ Points"':''}>${k==='RankChange'?'Δ RANK':k==='PointsChange'?'<span aria-hidden="true">Δ</span>':esc(k)}${sort===k?(direction<0?' ↓':' ↑'):''}</button></th>`).join('')+'</tr>';
+ const th=document.querySelector('#rating-table thead');th.innerHTML='<tr>'+cols.map(k=>`<th scope="col" aria-sort="${sort===k?(direction<0?'descending':'ascending'):'none'}"><button data-sort="${esc(k)}" title="${t('sort')} ${k==='PointsChange'?'Δ Points':esc(k)}"${k==='PointsChange'?' aria-label="Δ Points"':''}>${k==='RankChange'?'Δ RANK':k==='PointsChange'?'<span aria-hidden="true">Δ</span>':esc(k)}${sort===k?(direction<0?' ↓':' ↑'):''}</button></th>`).join('')+'</tr>';
  th.querySelectorAll('button').forEach(b=>b.onclick=()=>{direction=sort===b.dataset.sort?-direction:(b.dataset.sort==='PlayerID'||b.dataset.sort==='#'?1:-1);sort=b.dataset.sort;render()});
  const query=$('search').value.trim().toLowerCase();const filtered=rows.filter(r=>r.name.toLowerCase().includes(query));
  filtered.sort((a,b)=>{const x=value(a,sort),y=value(b,sort);if(x==null||y==null)return x==null?(y==null?a.rank-b.rank:1):-1;const parse=v=>sort==='Confidence'?Number(String(v).replace(/%$/,'')):numeric(v)?Number(v):NaN;const aNumber=parse(x),bNumber=parse(y);const diff=Number.isFinite(aNumber)&&Number.isFinite(bNumber)?aNumber-bNumber:String(x).localeCompare(String(y));return diff*direction||a.rank-b.rank});
- document.querySelector('tbody').innerHTML=filtered.length?filtered.map(r=>`<tr data-player="${esc(r.name)}" class="${r.rank===1?'r1':''}">${cols.map(k=>cell(r,k)).join('')}</tr>`).join(''):`<tr><td colspan="${cols.length}">${t('noPlayers')}: “${esc($('search').value)}”.</td></tr>`;
+ document.querySelector('#rating-table tbody').innerHTML=filtered.length?filtered.map(r=>`<tr data-player="${esc(r.name)}" class="${r.rank===1?'r1':''}">${cols.map(k=>cell(r,k)).join('')}</tr>`).join(''):`<tr><td colspan="${cols.length}">${t('noPlayers')}: “${esc($('search').value)}”.</td></tr>`;
  $('player-count').textContent=`${filtered.length} / ${rows.length} ${t('players').toUpperCase()}`;
 }
 $('game').onchange=()=>{const id=manifest.games[game][index].id;game=$('game').value;index=manifest.games[game].findIndex(r=>r.id===id);if(index<0)index=manifest.games[game].length-1;sort='Points';direction=-1;$('search').value='';load()};
@@ -121,4 +121,5 @@ function releaseSummary(){
   d.matches!=null?`${d.matches} ${t('matches')}`:null,`${rows.length} ${t('players')}`].filter(Boolean).join(' · ');
 }
 $('language').onchange=()=>{lang=$('language').value;try{localStorage.setItem('ranking-language',lang)}catch{}applyLanguage(lang);if(meta){stateURL();render();renderDocs(meta,lang);releaseSummary()}};
-try{[manifest,display]=await Promise.all([json('data/manifest.json'),json('data/release-display.json')]);readURL();await load()}catch(e){$('status').textContent=t('archiveFailed');console.error(e)}
+$('series').onchange=()=>{manifest=$('series').value==='archive'?archive:live;index=manifest.games[game].length-1;$('search').value='';load()};
+try{[live,display,archive]=await Promise.all([json('data/manifest.json'),json('data/release-display.json'),json('data/archive113.json')]);readURL();await load()}catch(e){$('status').textContent=t('archiveFailed');console.error(e)}

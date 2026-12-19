@@ -90,3 +90,71 @@ th button[data-sort="PointsChange"]{font-size:10px;padding-left:3px;padding-righ
 /* Keep the period endpoint prominent. */
 #ranking-title .period-start{color:var(--dim)}
 #ranking-title .period-end{color:#f3f3f3}
+
+.chapter[id^="r1940-"] .formula {white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}
+.chapter[id^="r1940-"] details {margin:14px 0;color:var(--muted);font-size:15px}
+.chapter[id^="r1940-"] summary {cursor:pointer;color:var(--cyan);padding:7px 0}
+.chapter[id^="r1940-"] .doc-table {table-layout:auto}
+.chapter[id^="r1940-"] .doc-table td {overflow-wrap:anywhere}
+.chapter[id^="r1940-"] a:not([href^="#"]) {color:var(--cyan);text-decoration:underline}
+
+/* Content determines the height of the header and release selector. */
+.topline,.topline>div,.brand,.table-toolbar,.table-actions,.table-caption,footer{flex-wrap:wrap;height:auto;row-gap:12px}
+.topline{min-height:70px;padding-block:14px;column-gap:20px}
+.topline>div{justify-content:flex-start}
+header{gap:clamp(32px,6vw,100px)}
+.identity h1{white-space:normal;transform:none;width:100%;font-size:clamp(27px,8.25cqw,78px);line-height:1.1;overflow-wrap:anywhere;text-wrap:balance}
+.identity p,.section-heading,.chapter,.document-layout>*,.table-actions,.table-caption,.settings,.settings>*{min-width:0;overflow-wrap:anywhere}
+.identity #series{max-width:100%;margin-block:4px;vertical-align:middle}
+.settings{grid-template-columns:minmax(0,1fr);row-gap:9px}
+.settings select{max-width:100%;height:auto;min-height:45px}
+.view-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:auto}
+.view-switch button{min-width:0;padding:12px 5px;white-space:normal;overflow-wrap:anywhere}
+.release-nav{min-height:140px;height:auto;padding-block:20px;gap:clamp(10px,2vw,32px)}
+.release-center{min-width:0;flex:0 1 440px;overflow-wrap:anywhere}
+.release-center h2{white-space:normal;line-height:1.35}
+.period-start,.period-end{display:inline-block}
+.months{flex-shrink:0}
+.table-wrap{max-width:100%;overflow-x:auto}
+.table-actions .search{min-width:0;max-width:100%;flex:1 1 145px}
+.table-actions .search input{min-width:0;width:100%}
+.table-actions #download{white-space:nowrap}
+.ms .lbl{width:auto;margin-right:.35em}
+td.expl,.expl-line,.ms{overflow-wrap:anywhere}
+.chapter .doc-table th{position:static;white-space:normal}
+.chapter .formula{white-space:pre-wrap;overflow-wrap:anywhere}
+.document-layout nav{max-height:calc(100dvh - 60px);overflow-y:auto}
+.document-layout nav a{line-height:1.45}
+@media(max-width:1100px){
+ .release-nav .months{display:none}
+ .document-layout{grid-template-columns:190px minmax(0,1fr)}
+ header{gap:32px}
+}
+@media(max-width:800px){
+ .document-layout{display:block}
+ .document-layout nav{position:static;max-height:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:28px}
+ .settings{display:flex;flex-direction:column;align-items:stretch;justify-content:start;gap:7px}
+ .settings .control-label,.settings .language-label{margin-top:8px}
+ .settings select,.settings #language{font-size:12px;padding:10px 8px;height:auto}
+ .settings .view-switch{width:100%}
+ .table-toolbar{gap:14px}
+ .table-actions{width:100%;gap:12px}
+ .release-nav{gap:10px}
+ .release-center{flex:1}
+ .topline .brand{gap:7px}
+}
+@media(max-width:540px){
+ .topline{align-items:flex-start;flex-direction:column;justify-content:center}
+ .topline>div{gap:18px}
+ .document-layout nav{grid-template-columns:minmax(0,1fr)}
+ .release-nav{gap:6px}
+ .release-nav>button{width:34px;height:38px}
+ .release-center h2{font-size:16px}
+ .chapter h3,.section-heading h2{font-size:clamp(24px,7vw,32px);line-height:1.2}
+ .chapter .formula{padding:12px}
+ .chapter .doc-table td,.chapter .doc-table th{padding:8px}
+ .settings #game{font-size:clamp(10px,2.95vw,12px)}
+ .table-caption{font-size:11px}
+ .community-links{gap:6px 14px}
+ footer{padding-block:20px}
+}
