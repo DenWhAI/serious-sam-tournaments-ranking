@@ -454,7 +454,7 @@
       "brkeen chevap": 1.209,
       "shotty trouble": 1.003,
       "cairo city": 0.99,
-      "medina": 1.097,
+      "medina": 1.008,
       "yards of death": 0.845,
       "unfinished complex": 0.971,
       "oasis": 0.704,
@@ -465,7 +465,8 @@
       "street wars": 0.61,
       "little trouble + slumoner + shotty trouble": 0.856,
       "unfinished complex + little trouble + cairo city + shotty trouble": 0.948,
-      "medina's ghetto + street wars": 0.627
+      "medina's ghetto + street wars": 0.627,
+      "medinaEarly": 0.886
     }
   },
   "TSE": {
