@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "game": "BFE",
+  "id": "2026-12-06-1226",
+  "period": {
+    "from": "2026-09-18",
+    "to": "2026-12-06"
+  },
+  "algorithmVersion": "current",
+  "historicalChain": true,
+  "preliminary": false,
+  "baseId": "2026-09-01-0926",
+  "divisionCorrection": false
+}

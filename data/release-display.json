@@ -247,7 +247,7 @@
       "matches": 43,
       "weekends": "SW 172 — SW 179"
     },
-    "2025-11-09-1940-pre": {
+    "2025-11-09-pre": {
       "number": 0,
       "matches": 15,
       "labels": {
@@ -304,7 +304,7 @@
         "Krieger": 15.88
       }
     },
-    "2025-12-31-1940-december": {
+    "2025-12-31-december": {
       "number": 1,
       "matches": 38,
       "labels": {
@@ -356,7 +356,7 @@
           "Activity": "11",
           "Match Days": "6",
           "Result Score": "72.59",
-          "Opponent Strength": "1183.28",
+          "Opponent Strength": "1235.40",
           "Map Score": "92.27",
           "Format Score": "62.21",
           "Recency": "0.79"
@@ -365,7 +365,7 @@
           "Activity": "14",
           "Match Days": "9",
           "Result Score": "52.70",
-          "Opponent Strength": "912.54",
+          "Opponent Strength": "914.94",
           "Map Score": "91.78",
           "Format Score": "44.19",
           "Recency": "0.76"
@@ -374,7 +374,7 @@
           "Activity": "8",
           "Match Days": "4",
           "Result Score": "43.23",
-          "Opponent Strength": "1774.74",
+          "Opponent Strength": "1781.07",
           "Map Score": "87.41",
           "Format Score": "54.69",
           "Recency": "0.66"
@@ -383,7 +383,7 @@
           "Activity": "14",
           "Match Days": "8",
           "Result Score": "41.86",
-          "Opponent Strength": "1294.71",
+          "Opponent Strength": "1285.91",
           "Map Score": "86.79",
           "Format Score": "39.70",
           "Recency": "0.74"
@@ -392,7 +392,7 @@
           "Activity": "7",
           "Match Days": "3",
           "Result Score": "77.09",
-          "Opponent Strength": "1224.80",
+          "Opponent Strength": "1231.43",
           "Map Score": "100.35",
           "Format Score": "68.18",
           "Recency": "0.63"
@@ -401,7 +401,7 @@
           "Activity": "10",
           "Match Days": "8",
           "Result Score": "61.33",
-          "Opponent Strength": "983.15",
+          "Opponent Strength": "985.04",
           "Map Score": "86.59",
           "Format Score": "37.42",
           "Recency": "0.81"
@@ -410,7 +410,7 @@
           "Activity": "12",
           "Match Days": "6",
           "Result Score": "39.48",
-          "Opponent Strength": "1237.84",
+          "Opponent Strength": "1256.33",
           "Map Score": "84.91",
           "Format Score": "43.55",
           "Recency": "0.78"
@@ -419,7 +419,7 @@
           "Activity": "12",
           "Match Days": "7",
           "Result Score": "41.14",
-          "Opponent Strength": "1380.14",
+          "Opponent Strength": "1390.83",
           "Map Score": "88.94",
           "Format Score": "42.97",
           "Recency": "0.73"
@@ -428,7 +428,7 @@
           "Activity": "5",
           "Match Days": "5",
           "Result Score": "45.65",
-          "Opponent Strength": "1447.75",
+          "Opponent Strength": "1429.30",
           "Map Score": "91.14",
           "Format Score": "42.85",
           "Recency": "0.75"
@@ -437,7 +437,7 @@
           "Activity": "5",
           "Match Days": "4",
           "Result Score": "47.89",
-          "Opponent Strength": "1058.75",
+          "Opponent Strength": "1062.26",
           "Map Score": "99.41",
           "Format Score": "44.92",
           "Recency": "0.69"
@@ -446,7 +446,7 @@
           "Activity": "7",
           "Match Days": "5",
           "Result Score": "35.69",
-          "Opponent Strength": "1372.56",
+          "Opponent Strength": "1373.52",
           "Map Score": "82.12",
           "Format Score": "37.43",
           "Recency": "0.82"
@@ -455,7 +455,7 @@
           "Activity": "2",
           "Match Days": "2",
           "Result Score": "48.52",
-          "Opponent Strength": "1461.25",
+          "Opponent Strength": "1445.96",
           "Map Score": "68.80",
           "Format Score": "33.29",
           "Recency": "0.62",
@@ -466,7 +466,7 @@
           "Activity": "6",
           "Match Days": "4",
           "Result Score": "29.41",
-          "Opponent Strength": "1148.09",
+          "Opponent Strength": "1168.12",
           "Map Score": "99.29",
           "Format Score": "42.71",
           "Recency": "0.66"
@@ -475,7 +475,7 @@
           "Activity": "5",
           "Match Days": "3",
           "Result Score": "44.49",
-          "Opponent Strength": "1154.69",
+          "Opponent Strength": "1164.82",
           "Map Score": "80.33",
           "Format Score": "31.09",
           "Recency": "0.77"
@@ -484,7 +484,7 @@
           "Activity": "4",
           "Match Days": "3",
           "Result Score": "65.29",
-          "Opponent Strength": "823.21",
+          "Opponent Strength": "808.59",
           "Map Score": "121.22",
           "Format Score": "69.33",
           "Recency": "0.91"
@@ -493,7 +493,7 @@
           "Activity": "5",
           "Match Days": "3",
           "Result Score": "19.77",
-          "Opponent Strength": "1179.50",
+          "Opponent Strength": "1203.14",
           "Map Score": "88.99",
           "Format Score": "51.45",
           "Recency": "0.80"
@@ -518,7 +518,7 @@
         "Silver": 43.59
       }
     },
-    "2026-07-01-1940-0726": {
+    "2026-07-01-0726": {
       "number": 2,
       "matches": 87,
       "labels": {
@@ -605,7 +605,7 @@
         "TURMS": 6.2
       }
     },
-    "2026-09-01-1940-0926": {
+    "2026-09-01-0926": {
       "number": 3,
       "matches": 29,
       "labels": {
@@ -655,7 +655,7 @@
         "Alezanco": 49.07
       }
     },
-    "2026-11-15-1940-1126": {
+    "2026-11-15-1126": {
       "number": 4,
       "matches": 43,
       "labels": {
@@ -709,7 +709,7 @@
         "NekoRanger": 8.58
       }
     },
-    "2026-12-06-1940-1226": {
+    "2026-12-06-1226": {
       "number": 5,
       "matches": 55,
       "labels": {
@@ -1057,7 +1057,7 @@
       "matches": 47,
       "weekends": "SW 172 — SW 179"
     },
-    "2025-11-09-1940wg-pre": {
+    "2025-11-09-pre": {
       "number": 0,
       "matches": 29,
       "labels": {
@@ -1150,7 +1150,7 @@
         "JonyGrey": 6.89
       }
     },
-    "2025-12-31-1940wg-december": {
+    "2025-12-31-december": {
       "number": 1,
       "matches": 71,
       "labels": {
@@ -1251,7 +1251,7 @@
           "Activity": "11",
           "Match Days": "5",
           "Result Score": "70.05",
-          "Opponent Strength": "1589.25",
+          "Opponent Strength": "1687.58",
           "Map Score": "97.85",
           "Format Score": "100.00",
           "Recency": "0.87"
@@ -1260,7 +1260,7 @@
           "Activity": "25",
           "Match Days": "11",
           "Result Score": "53.53",
-          "Opponent Strength": "1456.99",
+          "Opponent Strength": "1533.06",
           "Map Score": "90.88",
           "Format Score": "66.50",
           "Recency": "0.86"
@@ -1269,7 +1269,7 @@
           "Activity": "16",
           "Match Days": "9",
           "Result Score": "48.66",
-          "Opponent Strength": "1635.77",
+          "Opponent Strength": "1694.50",
           "Map Score": "89.37",
           "Format Score": "54.97",
           "Recency": "0.86"
@@ -1278,7 +1278,7 @@
           "Activity": "6",
           "Match Days": "4",
           "Result Score": "43.51",
-          "Opponent Strength": "1939.07",
+          "Opponent Strength": "1969.54",
           "Map Score": "81.48",
           "Format Score": "61.82",
           "Recency": "0.81"
@@ -1287,7 +1287,7 @@
           "Activity": "22",
           "Match Days": "10",
           "Result Score": "50.03",
-          "Opponent Strength": "1533.22",
+          "Opponent Strength": "1599.97",
           "Map Score": "92.27",
           "Format Score": "66.46",
           "Recency": "0.88"
@@ -1296,7 +1296,7 @@
           "Activity": "14",
           "Match Days": "8",
           "Result Score": "38.27",
-          "Opponent Strength": "1688.13",
+          "Opponent Strength": "1728.78",
           "Map Score": "86.12",
           "Format Score": "60.54",
           "Recency": "0.84"
@@ -1305,7 +1305,7 @@
           "Activity": "3",
           "Match Days": "3",
           "Result Score": "35.13",
-          "Opponent Strength": "1576.39",
+          "Opponent Strength": "1665.23",
           "Map Score": "80.87",
           "Format Score": "47.50",
           "Recency": "0.81"
@@ -1314,7 +1314,7 @@
           "Activity": "14",
           "Match Days": "9",
           "Result Score": "45.21",
-          "Opponent Strength": "1540.85",
+          "Opponent Strength": "1628.20",
           "Map Score": "87.53",
           "Format Score": "52.87",
           "Recency": "0.86"
@@ -1323,7 +1323,7 @@
           "Activity": "7",
           "Match Days": "4",
           "Result Score": "54.05",
-          "Opponent Strength": "1200.65",
+          "Opponent Strength": "1235.77",
           "Map Score": "94.46",
           "Format Score": "49.50",
           "Recency": "0.96"
@@ -1332,7 +1332,7 @@
           "Activity": "9",
           "Match Days": "7",
           "Result Score": "68.08",
-          "Opponent Strength": "634.42",
+          "Opponent Strength": "654.61",
           "Map Score": "88.36",
           "Format Score": "51.73",
           "Recency": "0.88"
@@ -1341,7 +1341,7 @@
           "Activity": "7",
           "Match Days": "4",
           "Result Score": "38.04",
-          "Opponent Strength": "1266.40",
+          "Opponent Strength": "1302.02",
           "Map Score": "94.46",
           "Format Score": "49.50",
           "Recency": "0.96"
@@ -1350,7 +1350,7 @@
           "Activity": "2",
           "Match Days": "2",
           "Result Score": "38.87",
-          "Opponent Strength": "1414.16",
+          "Opponent Strength": "1478.94",
           "Map Score": "89.33",
           "Format Score": "38.33",
           "Recency": "0.91"
@@ -1359,7 +1359,7 @@
           "Activity": "3",
           "Match Days": "3",
           "Result Score": "55.84",
-          "Opponent Strength": "436.57",
+          "Opponent Strength": "450.26",
           "Map Score": "82.16",
           "Format Score": "40.27",
           "Recency": "0.76",
@@ -1370,7 +1370,7 @@
           "Activity": "8",
           "Match Days": "7",
           "Result Score": "57.25",
-          "Opponent Strength": "292.68",
+          "Opponent Strength": "293.71",
           "Map Score": "90.60",
           "Format Score": "45.94",
           "Recency": "0.86"
@@ -1379,7 +1379,7 @@
           "Activity": "6",
           "Match Days": "5",
           "Result Score": "28.82",
-          "Opponent Strength": "457.07",
+          "Opponent Strength": "463.79",
           "Map Score": "85.37",
           "Format Score": "49.78",
           "Recency": "0.82"
@@ -1388,7 +1388,7 @@
           "Activity": "4",
           "Match Days": "4",
           "Result Score": "44.94",
-          "Opponent Strength": "422.62",
+          "Opponent Strength": "432.31",
           "Map Score": "88.68",
           "Format Score": "42.05",
           "Recency": "0.83"
@@ -1397,7 +1397,7 @@
           "Activity": "4",
           "Match Days": "2",
           "Result Score": "56.96",
-          "Opponent Strength": "56.28",
+          "Opponent Strength": "56.13",
           "Map Score": "87.80",
           "Format Score": "47.33",
           "Recency": "0.71",
@@ -1408,7 +1408,7 @@
           "Activity": "10",
           "Match Days": "5",
           "Result Score": "51.24",
-          "Opponent Strength": "114.30",
+          "Opponent Strength": "120.75",
           "Map Score": "92.61",
           "Format Score": "45.63",
           "Recency": "0.79"
@@ -1417,7 +1417,7 @@
           "Activity": "3",
           "Match Days": "3",
           "Result Score": "36.76",
-          "Opponent Strength": "122.05",
+          "Opponent Strength": "126.68",
           "Map Score": "77.76",
           "Format Score": "38.74",
           "Recency": "0.74"
@@ -1426,7 +1426,7 @@
           "Activity": "7",
           "Match Days": "3",
           "Result Score": "47.79",
-          "Opponent Strength": "97.50",
+          "Opponent Strength": "100.61",
           "Map Score": "93.60",
           "Format Score": "47.42",
           "Recency": "0.80"
@@ -1435,7 +1435,7 @@
           "Activity": "5",
           "Match Days": "2",
           "Result Score": "45.08",
-          "Opponent Strength": "60.20",
+          "Opponent Strength": "59.64",
           "Map Score": "100.01",
           "Format Score": "48.97",
           "Recency": "0.77",
@@ -1446,7 +1446,7 @@
           "Activity": "8",
           "Match Days": "5",
           "Result Score": "50.73",
-          "Opponent Strength": "162.63",
+          "Opponent Strength": "174.09",
           "Map Score": "88.55",
           "Format Score": "43.13",
           "Recency": "0.82"
@@ -1455,7 +1455,7 @@
           "Activity": "1",
           "Match Days": "1",
           "Result Score": "47.37",
-          "Opponent Strength": "61.70",
+          "Opponent Strength": "62.07",
           "Map Score": "99.00",
           "Format Score": "50.00",
           "Recency": "0.81",
@@ -1466,7 +1466,7 @@
           "Activity": "2",
           "Match Days": "2",
           "Result Score": "36.65",
-          "Opponent Strength": "213.44",
+          "Opponent Strength": "228.83",
           "Map Score": "95.03",
           "Format Score": "47.59",
           "Recency": "0.92"
@@ -1475,7 +1475,7 @@
           "Activity": "1",
           "Match Days": "1",
           "Result Score": "49.51",
-          "Opponent Strength": "60.66",
+          "Opponent Strength": "60.02",
           "Map Score": "70.40",
           "Format Score": "37.33",
           "Recency": "0.64",
@@ -1486,7 +1486,7 @@
           "Activity": "1",
           "Match Days": "1",
           "Result Score": "23.08",
-          "Opponent Strength": "52.84",
+          "Opponent Strength": "51.53",
           "Map Score": "88.60",
           "Format Score": "40.33",
           "Recency": "0.81",
@@ -1497,7 +1497,7 @@
           "Activity": "1",
           "Match Days": "1",
           "Result Score": "0.00",
-          "Opponent Strength": "52.84",
+          "Opponent Strength": "51.53",
           "Map Score": "94.50",
           "Format Score": "35.50",
           "Recency": "0.81",
@@ -1535,7 +1535,7 @@
         "JonyGrey": 1.58
       }
     },
-    "2026-07-01-1940wg-0726": {
+    "2026-07-01-0726": {
       "number": 2,
       "matches": 162,
       "labels": {
@@ -1652,7 +1652,7 @@
         "TURMS": 33.13
       }
     },
-    "2026-09-01-1940wg-0926": {
+    "2026-09-01-0926": {
       "number": 3,
       "matches": 91,
       "labels": {
@@ -1778,7 +1778,7 @@
         "GEO": 32.92
       }
     },
-    "2026-11-15-1940wg-1126": {
+    "2026-11-15-1126": {
       "number": 4,
       "matches": 47,
       "labels": {
@@ -1882,7 +1882,7 @@
         "Kitten": 15.2
       }
     },
-    "2026-12-06-1940wg-1226": {
+    "2026-12-06-1226": {
       "number": 5,
       "matches": 67,
       "labels": {

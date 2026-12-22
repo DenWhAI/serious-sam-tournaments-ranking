@@ -1,0 +1,1291 @@
+{
+  "schemaVersion": 1,
+  "game": "BFE",
+  "id": "2026-09-01-0926",
+  "period": {
+    "from": "2026-07-18",
+    "to": "2026-09-01"
+  },
+  "algorithmVersion": "current",
+  "historicalChain": true,
+  "preliminary": false,
+  "baseId": "2026-07-01-0726",
+  "divisionCorrection": false,
+  "players": [
+    {
+      "name": "TaWRe",
+      "rank": 1,
+      "points": 2629,
+      "finalScore": 1.2641473108343328,
+      "division": "A",
+      "matchDays": 5,
+      "raw": {
+        "prestige": 2472
+      },
+      "model": {
+        "resultScore": 57.377771899874006,
+        "level": 2628.686600339079,
+        "confidence": 0.6556491160340449,
+        "performance": 2706.3932533154352,
+        "ownMaps": 7,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "0",
+        "#": "1",
+        "PlayerID": "TaWRe",
+        "Points": "2629",
+        "MapsPlayed": "7",
+        "Wins": "5",
+        "Draws": "0",
+        "Losses": "2",
+        "W-L": "3",
+        "Raw Score": "1.264",
+        "Explanation": "[Division A]"
+      },
+      "advanced": {
+        "RankChange": "0",
+        "#": "1",
+        "PlayerID": "TaWRe",
+        "Points": "2629",
+        "Performance": "2706.39",
+        "Confidence": "65.56%",
+        "Prestige": "2472",
+        "Result Score": "57.38",
+        "Opponent Strength": "1749.23",
+        "Format Score": "100.00",
+        "Activity": "7",
+        "Match Days": "5",
+        "Recency": "0.94",
+        "Map Score": "98.37",
+        "Maps Stats": "Freq: Tomb of Nefretari ×2",
+        "Format Stats": "Freq: duel ×7"
+      }
+    },
+    {
+      "name": "LIKBEZ",
+      "rank": 2,
+      "points": 2522,
+      "finalScore": 1.1997345559994697,
+      "division": "A",
+      "matchDays": 4,
+      "raw": {
+        "prestige": 2036
+      },
+      "model": {
+        "resultScore": 67.76529082340872,
+        "level": 2521.919385666058,
+        "confidence": 0.6117874143634846,
+        "performance": 2806.0613909952417,
+        "ownMaps": 6,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "0",
+        "#": "2",
+        "PlayerID": "LIKBEZ",
+        "Points": "2522",
+        "MapsPlayed": "6",
+        "Wins": "5",
+        "Draws": "0",
+        "Losses": "1",
+        "W-L": "4",
+        "Raw Score": "1.200",
+        "Explanation": "[Division A]"
+      },
+      "advanced": {
+        "RankChange": "0",
+        "#": "2",
+        "PlayerID": "LIKBEZ",
+        "Points": "2522",
+        "Performance": "2806.06",
+        "Confidence": "61.18%",
+        "Prestige": "2036",
+        "Result Score": "67.77",
+        "Opponent Strength": "1706.37",
+        "Format Score": "100.00",
+        "Activity": "6",
+        "Match Days": "4",
+        "Recency": "0.93",
+        "Map Score": "100.23",
+        "Maps Stats": "Freq: Cairo City ×2",
+        "Format Stats": "Freq: duel ×6"
+      }
+    },
+    {
+      "name": "Denger",
+      "rank": 3,
+      "points": 1872,
+      "finalScore": 0.786851130118943,
+      "division": "A",
+      "matchDays": 5,
+      "raw": {
+        "prestige": 1224
+      },
+      "model": {
+        "resultScore": 58.91222983778893,
+        "level": 1872.1635396995134,
+        "confidence": 0.8490751005028364,
+        "performance": 1958.7562467594678,
+        "ownMaps": 8,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "3",
+        "#": "3",
+        "PlayerID": "Denger",
+        "Points": "1872",
+        "MapsPlayed": "8",
+        "Wins": "6",
+        "Draws": "0",
+        "Losses": "2",
+        "W-L": "4",
+        "Raw Score": "0.787",
+        "Explanation": "[Division A]"
+      },
+      "advanced": {
+        "RankChange": "3",
+        "#": "3",
+        "PlayerID": "Denger",
+        "Points": "1872",
+        "Performance": "1958.76",
+        "Confidence": "84.91%",
+        "Prestige": "1224",
+        "Result Score": "58.91",
+        "Opponent Strength": "1288.47",
+        "Format Score": "100.00",
+        "Activity": "8",
+        "Match Days": "5",
+        "Recency": "0.95",
+        "Map Score": "99.64",
+        "Maps Stats": "Freq: Cairo City ×4",
+        "Format Stats": "Freq: duel ×8"
+      }
+    },
+    {
+      "name": "KANE",
+      "rank": 4,
+      "points": 1860,
+      "finalScore": 0.7785148261082672,
+      "division": "A",
+      "matchDays": 4,
+      "raw": {
+        "prestige": 2014
+      },
+      "model": {
+        "resultScore": 64.1910479115561,
+        "level": 1860.4135391892253,
+        "confidence": 0.7634688561473529,
+        "performance": 1815.9332953294004,
+        "ownMaps": 4,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "-1",
+        "#": "4",
+        "PlayerID": "KANE",
+        "Points": "1860",
+        "MapsPlayed": "4",
+        "Wins": "3",
+        "Draws": "0",
+        "Losses": "1",
+        "W-L": "2",
+        "Raw Score": "0.779",
+        "Explanation": "[Division A]"
+      },
+      "advanced": {
+        "RankChange": "-1",
+        "#": "4",
+        "PlayerID": "KANE",
+        "Points": "1860",
+        "Performance": "1815.93",
+        "Confidence": "76.35%",
+        "Prestige": "2014",
+        "Result Score": "64.19",
+        "Opponent Strength": "782.97",
+        "Format Score": "100.00",
+        "Activity": "4",
+        "Match Days": "4",
+        "Recency": "0.92",
+        "Map Score": "91.35",
+        "Maps Stats": "Freq: Little Trouble ×2",
+        "Format Stats": "Freq: duel ×4"
+      }
+    },
+    {
+      "name": "Almol",
+      "rank": 5,
+      "points": 1648,
+      "finalScore": 0.6411395773625752,
+      "division": "B",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 1183
+      },
+      "model": {
+        "resultScore": 61.867152788999796,
+        "level": 1647.570639916211,
+        "confidence": 0.805995732069841,
+        "performance": 1740.3225241617884,
+        "ownMaps": 4,
+        "technical": 1,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "2",
+        "#": "5",
+        "PlayerID": "Almol",
+        "Points": "1648",
+        "MapsPlayed": "4",
+        "Wins": "3",
+        "Draws": "0",
+        "Losses": "2",
+        "W-L": "1",
+        "Raw Score": "0.641",
+        "Explanation": "[Division B]"
+      },
+      "advanced": {
+        "RankChange": "2",
+        "#": "5",
+        "PlayerID": "Almol",
+        "Points": "1648",
+        "Performance": "1740.32",
+        "Confidence": "80.60%",
+        "Prestige": "1183",
+        "Result Score": "61.87",
+        "Opponent Strength": "1218.68",
+        "Format Score": "100.00",
+        "Activity": "4",
+        "Match Days": "3",
+        "Recency": "0.93",
+        "Map Score": "103.53",
+        "Maps Stats": "Freq: Unfinished Complex ×2",
+        "Format Stats": "Freq: duel ×4"
+      }
+    },
+    {
+      "name": "TAHK",
+      "rank": 6,
+      "points": 971,
+      "finalScore": 0.2712786744121564,
+      "division": "B",
+      "matchDays": 4,
+      "raw": {
+        "prestige": 1145
+      },
+      "model": {
+        "resultScore": 46.02159144040827,
+        "level": 970.7385204973605,
+        "confidence": 0.8234477817576813,
+        "performance": 938.4058725472871,
+        "ownMaps": 5,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "3",
+        "#": "6",
+        "PlayerID": "TAHK",
+        "Points": "971",
+        "MapsPlayed": "5",
+        "Wins": "3",
+        "Draws": "0",
+        "Losses": "2",
+        "W-L": "1",
+        "Raw Score": "0.271",
+        "Explanation": "[Division B]"
+      },
+      "advanced": {
+        "RankChange": "3",
+        "#": "6",
+        "PlayerID": "TAHK",
+        "Points": "971",
+        "Performance": "938.41",
+        "Confidence": "82.34%",
+        "Prestige": "1145",
+        "Result Score": "46.02",
+        "Opponent Strength": "1484.33",
+        "Format Score": "100.00",
+        "Activity": "5",
+        "Match Days": "4",
+        "Recency": "0.91",
+        "Map Score": "107.04",
+        "Maps Stats": "Freq: Tomb of Nefretari ×3",
+        "Format Stats": "Freq: duel ×5"
+      }
+    },
+    {
+      "name": "Rukimichimoshi",
+      "rank": 7,
+      "points": 865,
+      "finalScore": 0.17212638205437292,
+      "division": "B",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 1613
+      },
+      "model": {
+        "resultScore": 39.926210067947984,
+        "level": 865.1802677756809,
+        "confidence": 0.8060737176669318,
+        "performance": 761.1137206909897,
+        "ownMaps": 3,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "-2",
+        "#": "7",
+        "PlayerID": "Rukimichimoshi",
+        "Points": "865",
+        "MapsPlayed": "3",
+        "Wins": "0",
+        "Draws": "0",
+        "Losses": "3",
+        "W-L": "-3",
+        "Raw Score": "0.172",
+        "Explanation": "[Division B]"
+      },
+      "advanced": {
+        "RankChange": "-2",
+        "#": "7",
+        "PlayerID": "Rukimichimoshi",
+        "Points": "865",
+        "Performance": "761.11",
+        "Confidence": "80.61%",
+        "Prestige": "1613",
+        "Result Score": "39.93",
+        "Opponent Strength": "1483.58",
+        "Format Score": "100.00",
+        "Activity": "3",
+        "Match Days": "3",
+        "Recency": "0.89",
+        "Map Score": "109.07",
+        "Maps Stats": "Freq: Fiaca ×1",
+        "Format Stats": "Freq: duel ×3"
+      }
+    },
+    {
+      "name": "Supersniper98",
+      "rank": 8,
+      "points": 851,
+      "finalScore": 0.15830726048484106,
+      "division": "B",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 930
+      },
+      "model": {
+        "resultScore": 36.11090465955215,
+        "level": 851.3107492455941,
+        "confidence": 0.755688195989798,
+        "performance": 827.1446126731742,
+        "ownMaps": 3,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "3",
+        "#": "8",
+        "PlayerID": "Supersniper98",
+        "Points": "851",
+        "MapsPlayed": "3",
+        "Wins": "1",
+        "Draws": "0",
+        "Losses": "2",
+        "W-L": "-1",
+        "Raw Score": "0.158",
+        "Explanation": "[Division B]"
+      },
+      "advanced": {
+        "RankChange": "3",
+        "#": "8",
+        "PlayerID": "Supersniper98",
+        "Points": "851",
+        "Performance": "827.14",
+        "Confidence": "75.57%",
+        "Prestige": "930",
+        "Result Score": "36.11",
+        "Opponent Strength": "1969.67",
+        "Format Score": "100.00",
+        "Activity": "3",
+        "Match Days": "3",
+        "Recency": "0.91",
+        "Map Score": "106.30",
+        "Maps Stats": "Freq: Cairo City ×2",
+        "Format Stats": "Freq: duel ×3"
+      }
+    },
+    {
+      "name": "Fora",
+      "rank": 9,
+      "points": 697,
+      "finalScore": -0.011274645407994353,
+      "division": "B",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 753
+      },
+      "model": {
+        "resultScore": 38.33943737568276,
+        "level": 696.5485460517214,
+        "confidence": 0.8040858470813508,
+        "performance": 683.4436244243687,
+        "ownMaps": 5,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "4",
+        "#": "9",
+        "PlayerID": "Fora",
+        "Points": "697",
+        "MapsPlayed": "5",
+        "Wins": "1",
+        "Draws": "0",
+        "Losses": "4",
+        "W-L": "-3",
+        "Raw Score": "-0.011",
+        "Explanation": "[Division B]"
+      },
+      "advanced": {
+        "RankChange": "4",
+        "#": "9",
+        "PlayerID": "Fora",
+        "Points": "697",
+        "Performance": "683.44",
+        "Confidence": "80.41%",
+        "Prestige": "753",
+        "Result Score": "38.34",
+        "Opponent Strength": "1824.89",
+        "Format Score": "100.00",
+        "Activity": "5",
+        "Match Days": "3",
+        "Recency": "0.94",
+        "Map Score": "100.02",
+        "Maps Stats": "Freq: Unfinished Complex ×1",
+        "Format Stats": "Freq: duel ×5"
+      }
+    },
+    {
+      "name": "Clow",
+      "rank": 10,
+      "points": 650,
+      "finalScore": -0.06950233010102035,
+      "division": "B",
+      "matchDays": 2,
+      "raw": {
+        "prestige": 700
+      },
+      "model": {
+        "resultScore": 33.33135492989966,
+        "level": 649.5524477279561,
+        "confidence": 0.7408074178094416,
+        "performance": 632.668504750122,
+        "ownMaps": 3,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "4",
+        "#": "10",
+        "PlayerID": "Clow",
+        "Points": "650",
+        "MapsPlayed": "3",
+        "Wins": "0",
+        "Draws": "0",
+        "Losses": "3",
+        "W-L": "-3",
+        "Raw Score": "-0.070",
+        "Explanation": "[Division B]"
+      },
+      "advanced": {
+        "RankChange": "4",
+        "#": "10",
+        "PlayerID": "Clow",
+        "Points": "650",
+        "Performance": "632.67",
+        "Confidence": "74.08%",
+        "Prestige": "700",
+        "Result Score": "33.33",
+        "Opponent Strength": "1487.80",
+        "Format Score": "100.00",
+        "Activity": "3",
+        "Match Days": "2",
+        "Recency": "0.90",
+        "Map Score": "110.57",
+        "Maps Stats": "Freq: Brkeen Chevap ×1",
+        "Format Stats": "Freq: duel ×3"
+      }
+    },
+    {
+      "name": "NekoRanger",
+      "rank": 11,
+      "points": 627,
+      "finalScore": -0.0992826947003746,
+      "division": "B",
+      "matchDays": 4,
+      "raw": {
+        "prestige": 565
+      },
+      "model": {
+        "resultScore": 56.798606859242746,
+        "level": 626.6446395720141,
+        "confidence": 0.8322599184127667,
+        "performance": 639.8614446247789,
+        "ownMaps": 11,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "5",
+        "#": "11",
+        "PlayerID": "NekoRanger",
+        "Points": "627",
+        "MapsPlayed": "11",
+        "Wins": "9",
+        "Draws": "0",
+        "Losses": "2",
+        "W-L": "7",
+        "Raw Score": "-0.099",
+        "Explanation": "[Division B]"
+      },
+      "advanced": {
+        "RankChange": "5",
+        "#": "11",
+        "PlayerID": "NekoRanger",
+        "Points": "627",
+        "Performance": "639.86",
+        "Confidence": "83.23%",
+        "Prestige": "565",
+        "Result Score": "56.80",
+        "Opponent Strength": "271.69",
+        "Format Score": "100.00",
+        "Activity": "11",
+        "Match Days": "4",
+        "Recency": "0.93",
+        "Map Score": "99.33",
+        "Maps Stats": "Freq: Fiaca ×2",
+        "Format Stats": "Freq: duel ×11"
+      }
+    },
+    {
+      "name": "SeriousAle",
+      "rank": 12,
+      "points": 434,
+      "finalScore": -0.3999948576363076,
+      "division": "C",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 185
+      },
+      "model": {
+        "resultScore": 23.642478506837723,
+        "level": 433.8489978825145,
+        "confidence": 0.9402152396269357,
+        "performance": 457.4736328997237,
+        "ownMaps": 3,
+        "technical": 0,
+        "prestigeKind": "estimated"
+      },
+      "simple": {
+        "RankChange": "",
+        "#": "12",
+        "PlayerID": "SeriousAle",
+        "Points": "434",
+        "MapsPlayed": "3",
+        "Wins": "0",
+        "Draws": "0",
+        "Losses": "3",
+        "W-L": "-3",
+        "Raw Score": "-0.400",
+        "Explanation": "[Division C]"
+      },
+      "advanced": {
+        "RankChange": "",
+        "#": "12",
+        "PlayerID": "SeriousAle",
+        "Points": "434",
+        "Performance": "457.47",
+        "Confidence": "94.02%",
+        "Prestige": "185",
+        "Result Score": "23.64",
+        "Opponent Strength": "1793.38",
+        "Format Score": "100.00",
+        "Activity": "3",
+        "Match Days": "3",
+        "Recency": "0.91",
+        "Map Score": "106.90",
+        "Maps Stats": "Freq: Cairo City ×1",
+        "Format Stats": "Freq: duel ×3"
+      }
+    },
+    {
+      "name": "Telepuzik",
+      "rank": 13,
+      "points": 309,
+      "finalScore": -0.6747139958336434,
+      "division": "C",
+      "matchDays": 5,
+      "raw": {
+        "prestige": 178
+      },
+      "model": {
+        "resultScore": 49.6711339234607,
+        "level": 308.95848763558894,
+        "confidence": 0.9772555953984392,
+        "performance": 312.8090488908624,
+        "ownMaps": 13,
+        "technical": 0,
+        "prestigeKind": "estimated"
+      },
+      "simple": {
+        "RankChange": "",
+        "#": "13",
+        "PlayerID": "Telepuzik",
+        "Points": "309",
+        "MapsPlayed": "13",
+        "Wins": "7",
+        "Draws": "0",
+        "Losses": "6",
+        "W-L": "1",
+        "Raw Score": "-0.675",
+        "Explanation": "[Division C]"
+      },
+      "advanced": {
+        "RankChange": "",
+        "#": "13",
+        "PlayerID": "Telepuzik",
+        "Points": "309",
+        "Performance": "312.81",
+        "Confidence": "97.73%",
+        "Prestige": "178",
+        "Result Score": "49.67",
+        "Opponent Strength": "378.45",
+        "Format Score": "100.00",
+        "Activity": "13",
+        "Match Days": "5",
+        "Recency": "0.94",
+        "Map Score": "98.57",
+        "Maps Stats": "Freq: Unfinished Complex ×4",
+        "Format Stats": "Freq: duel ×13"
+      }
+    },
+    {
+      "name": "Rokunin",
+      "rank": 14,
+      "points": 298,
+      "finalScore": -0.703609201343163,
+      "division": "C",
+      "matchDays": 4,
+      "raw": {
+        "prestige": 236
+      },
+      "model": {
+        "resultScore": 62.072593279861195,
+        "level": 298.08642178870855,
+        "confidence": 0.8656382246118833,
+        "performance": 309.0100863911721,
+        "ownMaps": 12,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "5",
+        "#": "14",
+        "PlayerID": "Rokunin",
+        "Points": "298",
+        "MapsPlayed": "12",
+        "Wins": "8",
+        "Draws": "0",
+        "Losses": "4",
+        "W-L": "4",
+        "Raw Score": "-0.704",
+        "Explanation": "[Division C]"
+      },
+      "advanced": {
+        "RankChange": "5",
+        "#": "14",
+        "PlayerID": "Rokunin",
+        "Points": "298",
+        "Performance": "309.01",
+        "Confidence": "86.56%",
+        "Prestige": "236",
+        "Result Score": "62.07",
+        "Opponent Strength": "215.05",
+        "Format Score": "100.00",
+        "Activity": "12",
+        "Match Days": "4",
+        "Recency": "0.94",
+        "Map Score": "96.73",
+        "Maps Stats": "Freq: Fiaca ×2",
+        "Format Stats": "Freq: duel ×12"
+      }
+    },
+    {
+      "name": "Mr.Chocolate",
+      "rank": 15,
+      "points": 241,
+      "finalScore": -0.874861444880791,
+      "division": "C",
+      "matchDays": 5,
+      "raw": {
+        "prestige": 276
+      },
+      "model": {
+        "resultScore": 49.33618489621844,
+        "level": 240.6244712724208,
+        "confidence": 0.8687612696929384,
+        "performance": 235.6579310252601,
+        "ownMaps": 14,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "2",
+        "#": "15",
+        "PlayerID": "Mr.Chocolate",
+        "Points": "241",
+        "MapsPlayed": "14",
+        "Wins": "5",
+        "Draws": "0",
+        "Losses": "9",
+        "W-L": "-4",
+        "Raw Score": "-0.875",
+        "Explanation": "[Division C]"
+      },
+      "advanced": {
+        "RankChange": "2",
+        "#": "15",
+        "PlayerID": "Mr.Chocolate",
+        "Points": "241",
+        "Performance": "235.66",
+        "Confidence": "86.88%",
+        "Prestige": "276",
+        "Result Score": "49.34",
+        "Opponent Strength": "417.10",
+        "Format Score": "100.00",
+        "Activity": "14",
+        "Match Days": "5",
+        "Recency": "0.93",
+        "Map Score": "97.24",
+        "Maps Stats": "Freq: Fiaca ×4",
+        "Format Stats": "Freq: duel ×14"
+      }
+    },
+    {
+      "name": "Overlord",
+      "rank": 16,
+      "points": 204,
+      "finalScore": -1.0051940015201175,
+      "division": "C",
+      "matchDays": 4,
+      "raw": {
+        "prestige": 219
+      },
+      "model": {
+        "resultScore": 63.269104216940924,
+        "level": 203.52051418645448,
+        "confidence": 0.8557328486826854,
+        "performance": 201.0472415226535,
+        "ownMaps": 12,
+        "technical": 2,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "4",
+        "#": "16",
+        "PlayerID": "Overlord",
+        "Points": "204",
+        "MapsPlayed": "12",
+        "Wins": "11",
+        "Draws": "0",
+        "Losses": "3",
+        "W-L": "8",
+        "Raw Score": "-1.005",
+        "Explanation": "[Division C]"
+      },
+      "advanced": {
+        "RankChange": "4",
+        "#": "16",
+        "PlayerID": "Overlord",
+        "Points": "204",
+        "Performance": "201.05",
+        "Confidence": "85.57%",
+        "Prestige": "219",
+        "Result Score": "63.27",
+        "Opponent Strength": "119.16",
+        "Format Score": "100.00",
+        "Activity": "12",
+        "Match Days": "4",
+        "Recency": "0.93",
+        "Map Score": "97.13",
+        "Maps Stats": "Freq: Medina ×3",
+        "Format Stats": "Freq: duel ×12"
+      }
+    },
+    {
+      "name": "Bio-mechanoid",
+      "rank": 17,
+      "points": 186,
+      "finalScore": -1.0732321372090587,
+      "division": "C",
+      "matchDays": 5,
+      "raw": {
+        "prestige": 209
+      },
+      "model": {
+        "resultScore": 58.18803259355479,
+        "level": 185.97250543720133,
+        "confidence": 0.8671856417042947,
+        "performance": 182.5455440966016,
+        "ownMaps": 14,
+        "technical": 3,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "4",
+        "#": "17",
+        "PlayerID": "Bio-mechanoid",
+        "Points": "186",
+        "MapsPlayed": "14",
+        "Wins": "11",
+        "Draws": "0",
+        "Losses": "6",
+        "W-L": "5",
+        "Raw Score": "-1.073",
+        "Explanation": "[Division C]"
+      },
+      "advanced": {
+        "RankChange": "4",
+        "#": "17",
+        "PlayerID": "Bio-mechanoid",
+        "Points": "186",
+        "Performance": "182.55",
+        "Confidence": "86.72%",
+        "Prestige": "209",
+        "Result Score": "58.19",
+        "Opponent Strength": "144.69",
+        "Format Score": "100.00",
+        "Activity": "14",
+        "Match Days": "5",
+        "Recency": "0.93",
+        "Map Score": "98.43",
+        "Maps Stats": "Freq: Brkeen Chevap ×3",
+        "Format Stats": "Freq: duel ×14"
+      }
+    },
+    {
+      "name": "Nics",
+      "rank": 18,
+      "points": 175,
+      "finalScore": -1.1180996050948109,
+      "division": "C",
+      "matchDays": 5,
+      "raw": {
+        "prestige": 178
+      },
+      "model": {
+        "resultScore": 68.74960438764043,
+        "level": 174.99315624232895,
+        "confidence": 0.972475571933147,
+        "performance": 174.9168005928737,
+        "ownMaps": 12,
+        "technical": 1,
+        "prestigeKind": "estimated"
+      },
+      "simple": {
+        "RankChange": "",
+        "#": "18",
+        "PlayerID": "Nics",
+        "Points": "175",
+        "MapsPlayed": "12",
+        "Wins": "10",
+        "Draws": "0",
+        "Losses": "3",
+        "W-L": "7",
+        "Raw Score": "-1.118",
+        "Explanation": "[Division C]"
+      },
+      "advanced": {
+        "RankChange": "",
+        "#": "18",
+        "PlayerID": "Nics",
+        "Points": "175",
+        "Performance": "174.92",
+        "Confidence": "97.25%",
+        "Prestige": "178",
+        "Result Score": "68.75",
+        "Opponent Strength": "60.41",
+        "Format Score": "100.00",
+        "Activity": "12",
+        "Match Days": "5",
+        "Recency": "0.91",
+        "Map Score": "94.97",
+        "Maps Stats": "Freq: Little Trouble ×4",
+        "Format Stats": "Freq: duel ×12"
+      }
+    },
+    {
+      "name": "Baltica",
+      "rank": 19,
+      "points": 135,
+      "finalScore": -1.2997970537381263,
+      "division": "C/D",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 205
+      },
+      "model": {
+        "resultScore": 36.98956634247451,
+        "level": 134.65251388857092,
+        "confidence": 0.8361303363628431,
+        "performance": 122.75593407937151,
+        "ownMaps": 6,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "3",
+        "#": "19",
+        "PlayerID": "Baltica",
+        "Points": "135",
+        "MapsPlayed": "6",
+        "Wins": "2",
+        "Draws": "0",
+        "Losses": "4",
+        "W-L": "-2",
+        "Raw Score": "-1.300",
+        "Explanation": "[Division C/D]"
+      },
+      "advanced": {
+        "RankChange": "3",
+        "#": "19",
+        "PlayerID": "Baltica",
+        "Points": "135",
+        "Performance": "122.76",
+        "Confidence": "83.61%",
+        "Prestige": "205",
+        "Result Score": "36.99",
+        "Opponent Strength": "198.40",
+        "Format Score": "100.00",
+        "Activity": "6",
+        "Match Days": "3",
+        "Recency": "0.90",
+        "Map Score": "89.12",
+        "Maps Stats": "Freq: Yards of Death ×1",
+        "Format Stats": "Freq: duel ×6"
+      }
+    },
+    {
+      "name": "Alezanco",
+      "rank": 20,
+      "points": 129,
+      "finalScore": -1.325964543015635,
+      "division": "C",
+      "matchDays": 1,
+      "raw": {
+        "prestige": 192
+      },
+      "model": {
+        "resultScore": 16.666666666666664,
+        "level": 129.32350429964055,
+        "confidence": 0.5668386490088263,
+        "performance": 90.28227853469421,
+        "ownMaps": 1,
+        "technical": 1,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "4",
+        "#": "20",
+        "PlayerID": "Alezanco",
+        "Points": "129",
+        "MapsPlayed": "1",
+        "Wins": "0",
+        "Draws": "0",
+        "Losses": "2",
+        "W-L": "-2",
+        "Raw Score": "-1.326",
+        "Explanation": "[Division C]"
+      },
+      "advanced": {
+        "RankChange": "4",
+        "#": "20",
+        "PlayerID": "Alezanco",
+        "Points": "129",
+        "Performance": "90.28",
+        "Confidence": "56.68%",
+        "Prestige": "192",
+        "Result Score": "16.67",
+        "Opponent Strength": "1860.41",
+        "Format Score": "100.00",
+        "Activity": "1",
+        "Match Days": "1",
+        "Recency": "0.92",
+        "Map Score": "99.00",
+        "Maps Stats": "Freq: Cairo City ×1",
+        "Format Stats": "Freq: duel ×1"
+      }
+    },
+    {
+      "name": "Silver",
+      "rank": 21,
+      "points": 56,
+      "finalScore": -1.801967075076669,
+      "division": "C/D",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 205
+      },
+      "model": {
+        "resultScore": 26.52894884211351,
+        "level": 56.48963641776012,
+        "confidence": 0.8323214020874183,
+        "performance": 42.56098483327025,
+        "ownMaps": 6,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "2",
+        "#": "21",
+        "PlayerID": "Silver",
+        "Points": "56",
+        "MapsPlayed": "6",
+        "Wins": "0",
+        "Draws": "0",
+        "Losses": "6",
+        "W-L": "-6",
+        "Raw Score": "-1.802",
+        "Explanation": "[Division C/D]"
+      },
+      "advanced": {
+        "RankChange": "2",
+        "#": "21",
+        "PlayerID": "Silver",
+        "Points": "56",
+        "Performance": "42.56",
+        "Confidence": "83.23%",
+        "Prestige": "205",
+        "Result Score": "26.53",
+        "Opponent Strength": "247.23",
+        "Format Score": "100.00",
+        "Activity": "6",
+        "Match Days": "3",
+        "Recency": "0.89",
+        "Map Score": "93.45",
+        "Maps Stats": "Freq: Cairo City ×2",
+        "Format Stats": "Freq: duel ×6"
+      }
+    },
+    {
+      "name": "Cofein",
+      "rank": 22,
+      "points": 26,
+      "finalScore": -2.2559093621907986,
+      "division": "D",
+      "matchDays": 5,
+      "raw": {
+        "prestige": 49
+      },
+      "model": {
+        "resultScore": 30.102991644553743,
+        "level": 25.63307207175642,
+        "confidence": 0.8473908934879361,
+        "performance": 22.82802405513272,
+        "ownMaps": 13,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "6",
+        "#": "22",
+        "PlayerID": "Cofein",
+        "Points": "26",
+        "MapsPlayed": "13",
+        "Wins": "3",
+        "Draws": "0",
+        "Losses": "10",
+        "W-L": "-7",
+        "Raw Score": "-2.256",
+        "Explanation": "[Division D]"
+      },
+      "advanced": {
+        "RankChange": "6",
+        "#": "22",
+        "PlayerID": "Cofein",
+        "Points": "26",
+        "Performance": "22.83",
+        "Confidence": "84.74%",
+        "Prestige": "49",
+        "Result Score": "30.10",
+        "Opponent Strength": "152.85",
+        "Format Score": "100.00",
+        "Activity": "13",
+        "Match Days": "5",
+        "Recency": "0.92",
+        "Map Score": "97.89",
+        "Maps Stats": "Freq: Little Trouble ×4",
+        "Format Stats": "Freq: duel ×13"
+      }
+    },
+    {
+      "name": "CursedBun",
+      "rank": 23,
+      "points": 24,
+      "finalScore": -2.290585330053366,
+      "division": "D",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 180
+      },
+      "model": {
+        "resultScore": 46.668467781339594,
+        "level": 24.15307152053561,
+        "confidence": 0.9369482666141136,
+        "performance": 21.057219204702427,
+        "ownMaps": 6,
+        "technical": 1,
+        "prestigeKind": "estimated"
+      },
+      "simple": {
+        "RankChange": "",
+        "#": "23",
+        "PlayerID": "CursedBun",
+        "Points": "24",
+        "MapsPlayed": "6",
+        "Wins": "3",
+        "Draws": "0",
+        "Losses": "4",
+        "W-L": "-1",
+        "Raw Score": "-2.291",
+        "Explanation": "[Division D]"
+      },
+      "advanced": {
+        "RankChange": "",
+        "#": "23",
+        "PlayerID": "CursedBun",
+        "Points": "24",
+        "Performance": "21.06",
+        "Confidence": "93.69%",
+        "Prestige": "180",
+        "Result Score": "46.67",
+        "Opponent Strength": "72.56",
+        "Format Score": "100.00",
+        "Activity": "6",
+        "Match Days": "3",
+        "Recency": "0.90",
+        "Map Score": "95.95",
+        "Maps Stats": "Freq: Little Trouble ×2",
+        "Format Stats": "Freq: duel ×6"
+      }
+    },
+    {
+      "name": "TURMS",
+      "rank": 24,
+      "points": 12,
+      "finalScore": -2.6862292290891467,
+      "division": "D",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 9
+      },
+      "model": {
+        "resultScore": 32.77855008979617,
+        "level": 12.42004866776918,
+        "confidence": 0.7825963931120291,
+        "performance": 13.781833376460991,
+        "ownMaps": 6,
+        "technical": 0,
+        "prestigeKind": "carried"
+      },
+      "simple": {
+        "RankChange": "6",
+        "#": "24",
+        "PlayerID": "TURMS",
+        "Points": "12",
+        "MapsPlayed": "6",
+        "Wins": "1",
+        "Draws": "0",
+        "Losses": "5",
+        "W-L": "-4",
+        "Raw Score": "-2.686",
+        "Explanation": "[Division D]"
+      },
+      "advanced": {
+        "RankChange": "6",
+        "#": "24",
+        "PlayerID": "TURMS",
+        "Points": "12",
+        "Performance": "13.78",
+        "Confidence": "78.26%",
+        "Prestige": "9",
+        "Result Score": "32.78",
+        "Opponent Strength": "123.14",
+        "Format Score": "100.00",
+        "Activity": "6",
+        "Match Days": "3",
+        "Recency": "0.89",
+        "Map Score": "107.75",
+        "Maps Stats": "Freq: Brkeen Chevap ×3",
+        "Format Stats": "Freq: duel ×6"
+      }
+    },
+    {
+      "name": "GEO",
+      "rank": 25,
+      "points": 8,
+      "finalScore": -2.9253135257136584,
+      "division": "D",
+      "matchDays": 3,
+      "raw": {
+        "prestige": 180
+      },
+      "model": {
+        "resultScore": 29.767619656615732,
+        "level": 8.451154531267877,
+        "confidence": 0.9255570647032331,
+        "performance": 6.7293915814500584,
+        "ownMaps": 5,
+        "technical": 1,
+        "prestigeKind": "estimated"
+      },
+      "simple": {
+        "RankChange": "",
+        "#": "25",
+        "PlayerID": "GEO",
+        "Points": "8",
+        "MapsPlayed": "5",
+        "Wins": "1",
+        "Draws": "0",
+        "Losses": "5",
+        "W-L": "-4",
+        "Raw Score": "-2.925",
+        "Explanation": "[Division D]"
+      },
+      "advanced": {
+        "RankChange": "",
+        "#": "25",
+        "PlayerID": "GEO",
+        "Points": "8",
+        "Performance": "6.73",
+        "Confidence": "92.56%",
+        "Prestige": "180",
+        "Result Score": "29.77",
+        "Opponent Strength": "79.80",
+        "Format Score": "100.00",
+        "Activity": "5",
+        "Match Days": "3",
+        "Recency": "0.87",
+        "Map Score": "96.34",
+        "Maps Stats": "Freq: Fiaca ×1",
+        "Format Stats": "Freq: duel ×5"
+      }
+    }
+  ]
+}
