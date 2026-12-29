@@ -35,7 +35,7 @@ locale.onchange=()=>{
  locale.value=document.documentElement.lang;
  if(next===locale.value)return;
  const anchor=document.querySelector('nav a[aria-current]')?.hash||location.hash;
- location.assign('awards-2026'+(next==='en'?'-en':'')+'.html'+(scrollY>200?anchor:''));
+ location.assign('awards-2026'+(next==='ru'?'-ru':'')+'.html'+(scrollY>200?anchor:''));
 };
 const links=[...document.querySelectorAll('nav a')], sections=[...document.querySelectorAll('section')];
 function mark(){const active=window.scrollY+innerHeight>=document.documentElement.scrollHeight-3?sections.at(-1):sections.filter(s=>s.getBoundingClientRect().top<=135).pop()||sections[0];for(const a of links){if(a.hash==='#'+active.id){if(!a.hasAttribute('aria-current')){a.setAttribute('aria-current','location');if(innerWidth<901)a.parentNode.scrollLeft=a.offsetLeft-10;else if(a.offsetTop<a.parentNode.scrollTop||a.offsetTop+a.offsetHeight>a.parentNode.scrollTop+a.parentNode.clientHeight)a.parentNode.scrollTop=a.offsetTop-60}}else a.removeAttribute('aria-current')}}
