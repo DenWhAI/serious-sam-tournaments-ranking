@@ -1,8 +1,8 @@
 import {captureRows,animateRows,captureWheel,animateWheel} from './motion.js';
-import { renderDocs } from './system.js?v=balance1';
+
 import {strings,applyLanguage} from './i18n.js?v=1940j';
 import {compareProfiles} from './profile-metrics.js?v=20261121-profile-2';
-let lang='en',display={};
+let docsPending=null,docsObserver=null,docsLoaded=false;function renderPendingDocs(){const p=docsPending;if(!p)return;docsPending=null;docsLoaded=true;import('./system.js?v=balance2').then(m=>m.renderDocs(p[0],p[1])).catch(console.error)}function scheduleDocs(meta,lang){docsPending=[meta,lang];if(docsLoaded){renderPendingDocs();return}if(docsObserver)return;const target=document.getElementById('methodology');if(!target||!('IntersectionObserver' in window)){renderPendingDocs();return}docsObserver=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting))renderPendingDocs()},{rootMargin:'600px 0px'});docsObserver.observe(target);if(target.getBoundingClientRect().top<innerHeight+600)renderPendingDocs()} let lang='en',display={};
 
 const t=key=>strings[lang][key];
 const $=id=>document.getElementById(id);
@@ -23,7 +23,7 @@ function readURL(){const p=new URLSearchParams(location.hash.startsWith('#game='
  index=found>=0?found:list.length-1;view=p.get('view')==='advanced'?'advanced':'simple';}
 async function load(motion=null){
  const request=++loadId;const list=manifest.games[game],release=list[index];
- document.documentElement.dataset.game=game;$('game').value=game;$('game-logo').src=`assets/logos/Serious${game}.png`;
+ document.documentElement.dataset.game=game;$('game').value=game;$('game-logo').src=`assets/logos/Serious${game}.webp`;
  $('previous').disabled=index===0;$('next').disabled=index===list.length-1;
  $('ranking-title').innerHTML=periodMarkup(release);renderPeriods();
  const around=(date,offset)=>{const d=new Date(date+'T12:00:00Z');d.setUTCMonth(d.getUTCMonth()+offset);return d.toLocaleDateString('en-US',{month:'short',timeZone:'UTC'})};
@@ -61,7 +61,7 @@ async function load(motion=null){
   snapshot.href=URL.createObjectURL(new Blob([JSON.stringify({...rating,period:{from:release.from,to:release.to},players:rows},null,2)],{type:'application/json'}));
   snapshot.download='ranking.json';
   document.title=`${game} · ${period(release)} | Serious Sam Tournaments`;
-  $('status').textContent='';$('rating-table').hidden=false;stateURL();render();renderDocs(meta,lang);releaseSummary();if(motion){animateRows(motion.rows);if(picker.hidden)animateWheel(motion.wheel,motion.direction)}
+  $('status').textContent='';$('rating-table').hidden=false;stateURL();render();scheduleDocs(meta,lang);releaseSummary();if(motion){animateRows(motion.rows);if(picker.hidden)animateWheel(motion.wheel,motion.direction)}
  }catch(e){if(request!==loadId)return;$('rating-table').hidden=true;$('status').replaceChildren(document.createTextNode(t('failed')));const retry=document.createElement('button');retry.textContent=t('retry');retry.onclick=()=>load();$('status').append(retry);console.error(e)}
 }
 const previous=r=>base.find(p=>p.name.toLowerCase()===r.name.toLowerCase());
@@ -217,5 +217,5 @@ function releaseSummary(){
 }
 
 
-$('language').onchange=()=>{lang=$('language').value;try{localStorage.setItem('ranking-language',lang)}catch{}applyLanguage(lang);if(meta){stateURL();render();renderDocs(meta,lang);releaseSummary()}};
+$('language').onchange=()=>{lang=$('language').value;try{localStorage.setItem('ranking-language',lang)}catch{}applyLanguage(lang);if(meta){stateURL();render();scheduleDocs(meta,lang);releaseSummary()}};
 try{[manifest,display]=await Promise.all([json('data/manifest.json'),json('data/release-display.json')]);readURL();await load()}catch(e){$('status').textContent=t('archiveFailed');console.error(e)}
