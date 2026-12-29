@@ -13,7 +13,7 @@ img{height:32px;max-width:56px;object-fit:contain;vertical-align:middle}
 .brand{height:64px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 .brand a,.brand-title{font-size:13px;font-weight:700;letter-spacing:.055em;text-decoration:none;color:var(--ink)}.brand a:hover{color:var(--gold)}.brand-title{display:flex;align-items:center}.brand img{margin-right:10px}.brand span{color:#c7ad84;margin-left:8px}
 .hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(230px,20vw,315px);border-bottom:1px solid var(--line);margin-bottom:46px}
-.art{position:absolute;inset:0 0 0 30%;z-index:-1;overflow:hidden;background:radial-gradient(ellipse at 70% 54%,#c3904521,transparent 51%);mask-image:linear-gradient(90deg,transparent,#000 31%,#000 95%,transparent)}
+.art{position:absolute;inset:0 0 0 30%;z-index:-1;overflow:hidden;background:radial-gradient(ellipse at 70% 54%,#c3904521,transparent 51%);mask-image:linear-gradient(90deg,transparent,#000 31%,#000 69%,transparent)}
 .threads{position:absolute;inset:0 0 9px;overflow:hidden;pointer-events:none;
  mask-image:linear-gradient(transparent,#000 10%,#000 88%,transparent)}
 .threads svg{position:absolute;width:115%;height:94%;left:-10%;top:0;overflow:visible}
@@ -26,11 +26,11 @@ h1{font:700 clamp(38px,4.5vw,72px)/1.18 var(--tech);margin:10px 0 14px;letter-sp
 h1 span{color:var(--gold)}.count{font-size:17px;color:var(--soft)}.count span{color:#987449;margin:0 12px}
 main{display:grid;grid-template-columns:clamp(216px,18vw,272px) minmax(0,1fr);gap:clamp(32px,4vw,72px)}
 aside{position:sticky;align-self:start;top:28px}
-aside .kicker{margin:0 0 21px 17px}
+aside .kicker{margin:0 0 21px 0}
 nav{position:relative;max-height:calc(100dvh - 90px);overflow:auto;scrollbar-width:thin}
-nav a{display:block;padding:10px 16px;color:#c4b8a6;text-decoration:none;font-size:14px;line-height:1.42;border-left:1px solid #57412c}
+nav a{display:block;padding:10px 16px 10px 0;color:#c4b8a6;text-decoration:none;font-size:14px;line-height:1.42}
 nav a span{font:12px var(--mono);color:#b69b72}
-nav a[aria-current],nav a:hover{color:#ffe1a0;border-color:#ffcb5f;background:linear-gradient(90deg,#ba822525,transparent)}
+nav a[aria-current],nav a:hover{color:#ffe1a0;background:linear-gradient(90deg,#ba822525,transparent)}
 nav a[aria-current] span{color:inherit}nav a:focus-visible{outline-offset:-2px}
 section{margin:0 0 64px}section+section{border-top:1px solid var(--line);padding-top:40px}
 h2{font:500 clamp(40px,4vw,60px)/1.12 var(--display);text-transform:uppercase;letter-spacing:.025em;margin:9px 0 5px;color:#ffe1a4}
@@ -101,6 +101,9 @@ article p{color:#e2d9cc}
 .event-cover{height:auto;width:100%;max-width:620px;display:block;margin:4px 0 18px}
 #n07 p{border-top:1px solid #46321e;padding:10px 0;margin:0}
 #n07 p:has(>strong){background:#d89a3310;border-left:2px solid #dab674;padding-inline:14px}
+#n07 p .crest{width:36px;height:22px;margin:0 6px 0 0;vertical-align:-4px}
+#n07 p .crest.chalice{width:22px}
+@media(max-width:480px){#n07 p .crest{width:30px;height:18px;margin-right:4px}#n07 p .crest.chalice{width:18px}}
 .best-match{margin-top:15px;padding:12px 0;border-bottom:1px solid #644824}
 .best-match a{color:#f5d393}
 @media(max-width:760px){article p,footer,.duration{line-height:1.65}}
@@ -126,7 +129,11 @@ header:has(+.honor){border-bottom:0;margin-bottom:0}
 #n13 footer .BFE{padding-top:0}
 /* Keep the grid visible behind the nomination list. */
 @media(min-width:901px){
+ .hero{margin-left:-14px}
+ .art{right:calc(clamp(16px,3.3vw,58px) - clamp(20px,5vw,85px))}
  aside{isolation:isolate}
+ nav{margin-inline:-14px}
+ nav a{padding:10px 16px 10px 14px}
  aside:before{content:"";position:absolute;inset:-12px -14px;z-index:-1;pointer-events:none;
  background:#06040280;border:1px solid #59432666}
 }
@@ -176,4 +183,29 @@ h2,.edition,.brand,.count,details{overflow-wrap:anywhere}
 @media(max-width:359px){.wrap{padding-inline:14px}article{padding:12px}.brand a,.brand-title{font-size:10px}}
 @media(max-height:430px) and (max-width:900px){nav a{padding-block:9px}html{scroll-padding-top:56px}}
 
+/* Inline text editor: edit the page copy in the browser and save the HTML. */
+#editbar{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid #6b512f;background:#120d08f2;box-shadow:0 10px 30px #0008;font:13px/1.3 "Chakra Petch","Segoe UI",sans-serif;color:#e2d9ca;border-radius:6px}
+#editbar .editbar-label{font:600 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#b79c76}
+#editbar button{font:600 13px/1 "Chakra Petch","Segoe UI",sans-serif;color:#1b130b;background:linear-gradient(180deg,#f2d493,#d9ae66);border:1px solid #ffe4ac;border-radius:4px;padding:8px 11px;cursor:pointer}
+#editbar button:hover{filter:brightness(1.08)}#editbar button:active{transform:translateY(1px)}
+#editbar button[aria-pressed="true"]{background:linear-gradient(180deg,#b79a69,#8d6a3e);color:#fff6e2;border-color:#d6b782}
+#editbar button:focus-visible{outline:2px solid #ffda76;outline-offset:2px}
+#editbar button:disabled{opacity:.55;cursor:default}
+#editStatus{font-size:12px;color:#c9bca8;max-width:220px}
+body.editing .wrap [contenteditable="true"]{outline:1px dashed #9a7a4b;outline-offset:4px;cursor:text}
+body.editing .wrap [contenteditable="true"]:focus{outline:2px solid #ffda76;outline-offset:3px;background-color:#ffda7608}
+body.editing .wrap a[href]{pointer-events:none;cursor:text}
+@media(max-width:759px){#editbar{left:10px;right:10px;bottom:10px;flex-wrap:wrap;justify-content:flex-start}.editbar-label{display:none}#editStatus{flex-basis:100%;max-width:none;min-height:1em}}
+@media print{#editbar{display:none}}
+
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.edition{display:flex;align-items:center;gap:10px}
+.edition img{height:34px;width:34px}
+.locale{display:block;width:min(345px,100%);font:12px/1.4 var(--mono);letter-spacing:.16em;color:#ebc989;margin:17px 0 6px}
+.locale select{display:block;margin-top:8px;width:100%;height:46px;padding-inline:13px;font:700 13px "Chakra Petch","Segoe UI",sans-serif;color:#ffe1a0;background:#120d08;border:1px solid #946d36;cursor:pointer}
+.locale select:hover{border-color:#e2b86f}
+.locale select:focus-visible{outline:2px solid #eab957;outline-offset:4px}
+.locale option:checked{background:#e3bd79;color:#170f07}
+.hero{padding-block:24px}
+@media(max-width:759px){.edition img{width:24px;height:24px}.edition{gap:6px}.locale{max-width:54vw;font-size:10px;margin-top:10px}.locale select{height:40px}.hero{padding-block:16px}}

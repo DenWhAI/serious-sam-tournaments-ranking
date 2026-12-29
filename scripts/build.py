@@ -6,6 +6,7 @@ out=ROOT/'_site';out.mkdir(exist_ok=True)
 for name in ['assets','data']:
     shutil.copytree(ROOT/name,out/name,dirs_exist_ok=True)
 shutil.copy2(ROOT/'awards-2026.html',out/'awards-2026.html')
+shutil.copy2(ROOT/'awards-2026-en.html',out/'awards-2026-en.html')
 shutil.copy2(ROOT/'index.html',out/'index.html')
 (out/'.nojekyll').touch()
 print('Pages artifact ready: _site')
