@@ -161,7 +161,7 @@
           const x = before[i].left-after[i].left, y = before[i].top-after[i].top;
           if (x || y) c.motion = c.el.animate([
             {transform:'translate('+x+'px,'+y+'px)'}, {transform:'none'}
-          ], {duration:420,easing:'cubic-bezier(.2,.8,.2,1)'});
+          ], {duration:changed && !selected ? 720 : 420,easing:'cubic-bezier(.2,.8,.2,1)'});
         });
       }
     }
