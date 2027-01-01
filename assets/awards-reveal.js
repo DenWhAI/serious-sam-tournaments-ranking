@@ -24,6 +24,81 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const trophy = '<svg class="award-trophy" viewBox="0 0 32 32" role="img" aria-label="'+winnerText+'"><path fill="currentColor" d="M7 3h18v3h6c0 8-4 11-10 12q-1 2-3.5 3v4H22l2 4H8l2-4h4.5v-4Q12 20 11 18C5 17 1 14 1 6h6zm0 6H4q.5 4 5 6zm18 0-2 6q4.5-2 5-6z" fill-rule="evenodd"/><path fill="#402708" d="m16 6 1.5 3 3.5.5-2.5 2.5.6 3.5-3.1-1.7-3.1 1.7.6-3.5L11 9.5l3.5-.5Z"/></svg>';
 
+  // Credit the nominated sides, including losing opponents. One credit per category.
+  const entrants = {
+    n01: ['Nekoranger','SeriousAle','Alezanco','Dima','Overlord'],
+    n02: ['Clow','Fora','Rukimichimoshi','Almol','TURMS'],
+    n03: ['Fora','Happiness','Peredoz','Telepuzik','Kaiden'],
+    n04: ['Rokunin Telepuzik Chocolate','LIKBEZ KANE','KANE','Clow Fora','LIKBEZ Fora Denger','Denger LIKBEZ'],
+    n05: ['Fora','Supersniper Chlorozom','Almol','Rokunin','Chocolate'],
+    n06: ['Denger KANE LIKBEZ','Clow Fora','Rukimichimoshi TAHK Almol','Clow Alezanco Silver Supersniper Chlorozom','Nekoranger Chocolate'],
+    n08: ['LIKBEZ','Chlorozom','Nekoranger','Rokunin','Overlord'],
+    n09: ['Clow Kleer Rukimichimoshi Supersniper Chlorozom',
+      'Rukimichimoshi Krieger Tawre Clow KANE Fora TAHK Solomon PACUL Kleer Supersniper LIKBEZ Almol Chlorozom Denger',
+      'KANE Unreal Ghost Rukimichimoshi Tawre Clow Supersniper Silver Dragonfly Alezanco',
+      'LIKBEZ Denger Nekoranger Rokunin Chocolate Solomon Baltica Rufous',
+      'Rukimichimoshi Nekoranger SeriousAle TAHK Almol','KANE Denger'],
+    n10: ['KANE Tawre','Rukimichimoshi Nekoranger','Clow TAHK','Rokunin Telepuzik','Overlord Bio-mechanoid','Clow Fora'],
+    n11: ['Clow Alezanco Silver','Almol TAHK Peredoz','Supersniper Chlorozom'],
+    n12: ['Clow','Denger','Rukimichimoshi','LIKBEZ','Tawre'],
+    n13: ['SeriousAle','Almol','Nekoranger','Rokunin','Kaiden','TURMS']
+  };
+  let tieWinner = null;
+  const summary = document.getElementById('award-summary');
+  const toggle = summary.querySelector('button');
+  const results = summary.querySelector('.award-results');
+  toggle.onclick = () => {
+    results.hidden = !results.hidden;
+    toggle.setAttribute('aria-expanded', String(!results.hidden));
+    toggle.textContent = results.hidden ? (ru?'Показать всех номинантов':'Show all nominees') : (ru?'Скрыть всех номинантов':'Hide all nominees');
+    if (!results.hidden) updateResults();
+  };
+
+  function updateResults() {
+    if (results.hidden) return;
+    const wins = new Map();
+    for (const [id, groups] of Object.entries(entrants)) {
+      const votes = polls[id];
+      const top = Math.max(...votes);
+      const tied = votes.filter(v => v === top).length > 1;
+      groups.forEach((group,i) => {
+        const letter = 'ABCDEF'[i];
+        const won = tied ? tieWinner === letter : votes[i] === top;
+        for (const name of new Set(group.split(' '))) {
+          if (!wins.has(name)) wins.set(name,[]);
+          if (won) wins.get(name).push(id);
+        }
+      });
+    }
+    results.replaceChildren();
+    const note = document.createElement('p');
+    note.textContent = ru ? 'Победа за матч засчитывается всем его участникам. «Лучший ивент» исключён.' : 'All participants share a match award. Best event is excluded.';
+    results.append(note);
+    if (!tieWinner) {
+      const pending = document.createElement('a');
+      pending.href = '#n13';
+      pending.textContent = ru ? 'Kaiden и TURMS делят 1–2-е места. Победа пока не засчитана.' : 'Kaiden and TURMS are tied for first. This award is pending.';
+      results.append(pending);
+    }
+    const table = document.createElement('table');
+    table.innerHTML = '<thead><tr><th>'+(ru?'Игрок':'Player')+'</th><th>'+(ru?'Победы':'Wins')+'</th><th>'+(ru?'Выигранные номинации':'Awards won')+'</th></tr></thead>';
+    const body = table.createTBody();
+    for (const [name, ids] of [...wins].sort(([a,x],[b,y]) => y.length-x.length || a.localeCompare(b,'en'))) {
+      const row = body.insertRow();
+      row.insertCell().textContent = name;
+      row.insertCell().textContent = ids.length;
+      const titles = row.insertCell();
+      for (const id of ids) {
+        const link = document.createElement('a');
+        link.href = '#'+id;
+        link.textContent = document.querySelector('#'+id+' h2').textContent;
+        if (titles.childNodes.length) titles.append(' · ');
+        titles.append(link);
+      }
+    }
+    results.append(table);
+  }
+
   for (const [id, reactions] of Object.entries(polls)) {
     const section = document.getElementById(id);
     const grid = section.querySelector('.grid');
@@ -60,7 +135,11 @@
         c.motion?.cancel();
         const visible = open.includes(c);
         const win = visible && (selected ? c === selected : leaders.length === 1 && c === leaders[0]);
-        const rank = selected && leaders.includes(c) ? open.indexOf(c)+1 : ranked.findIndex(r => r.score === c.score)+1;
+        const first = ranked.findIndex(r => r.score === c.score)+1;
+        const last = first + ranked.filter(r => r.score === c.score).length - 1;
+        const rank = selected && leaders.includes(c) ? open.indexOf(c)+1 :
+          first === last ? first : first+'-'+last;
+        c.badge.classList.toggle('shared-place', visible && typeof rank === 'string');
         c.badge.textContent = visible ? rank : c.letter;
         c.votes.hidden = !visible;
         c.votes.textContent = visible ? voteText+c.score : '';
@@ -70,6 +149,7 @@
         c.el.classList.toggle('award-current', c === changed);
         grid.append(c.el);
       }
+      if (leaders.length > 1) { tieWinner = selected?.letter; updateResults(); }
       undo.disabled = shown === 0;
       reveal.disabled = shown === cards.length;
       choose.hidden = !reveal.disabled || leaders.length < 2 || !!selected;
