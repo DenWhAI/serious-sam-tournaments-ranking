@@ -54,7 +54,68 @@
     if (!results.hidden) updateResults();
   };
 
+  const finals = document.createElement('div');
+  finals.id = 'award-finals';
+  finals.className = 'award-results';
+  finals.hidden = true;
+  const finalButton = document.createElement('button');
+  finalButton.type = 'button';
+  finalButton.setAttribute('aria-controls', finals.id);
+  const showFinals = ru ? 'Показать итоги по номинациям' : 'Show results by category';
+  finalButton.textContent = showFinals;
+  finalButton.setAttribute('aria-expanded', 'false');
+  summary.prepend(finalButton, finals);
+  finalButton.onclick = () => {
+    finals.hidden = !finals.hidden;
+    finalButton.setAttribute('aria-expanded', String(!finals.hidden));
+    finalButton.textContent = finals.hidden ? showFinals : (ru ? 'Скрыть итоги по номинациям' : 'Hide results by category');
+    renderFinals();
+  };
+
+  function renderFinals() {
+    if (finals.hidden) return;
+    const table = document.createElement('table');
+    const head = table.createTHead().insertRow();
+    for (const label of (ru ? ['Номинация','Победитель','Голоса'] : ['Category','Winner','Votes'])) {
+      const th = document.createElement('th');
+      th.scope = 'col';
+      th.textContent = label;
+      head.append(th);
+    }
+    const percent = new Intl.NumberFormat(ru ? 'ru-RU' : 'en-US', {maximumFractionDigits:1});
+    const body = table.createTBody();
+    function link(cell, id, name) {
+      const a = document.createElement('a');
+      a.href = '#'+id;
+      a.textContent = name;
+      cell.append(a);
+    }
+    for (const [id,reactions] of Object.entries(polls)) {
+      const scores = reactions.map(n => n-1);
+      const total = scores.reduce((a,b) => a+b,0);
+      const high = Math.max(...scores);
+      const leaders = scores.map((n,i) => n === high ? 'ABCDEF'[i] : '').filter(Boolean);
+      const pending = leaders.length > 1 && !tieWinner;
+      const winners = leaders.length > 1 && tieWinner ? [tieWinner] : leaders;
+      const row = body.insertRow();
+      link(row.insertCell(),id,document.querySelector('#'+id+' h2').textContent);
+      const names = row.insertCell();
+      winners.forEach((letter,i) => {
+        const card = 'c'+id.slice(1)+letter;
+        const title = document.querySelector('#'+card+' h3').cloneNode(true);
+        title.querySelectorAll('svg,img,i').forEach(el => el.remove());
+        if (i) names.append(' / ');
+        link(names,card,title.textContent.trim());
+      });
+      if (pending) names.append(ru ? ' · Ничья' : ' · Tie');
+      const votes = row.insertCell();
+      votes.textContent = (pending && ru ? 'по ' : '') + high + ' (' + percent.format(high*100/total) + '%)' + (pending && !ru ? ' each' : '');
+    }
+    finals.replaceChildren(table);
+  }
+
   function updateResults() {
+    renderFinals();
     if (results.hidden) return;
     const wins = new Map();
     for (const [id, groups] of Object.entries(entrants)) {

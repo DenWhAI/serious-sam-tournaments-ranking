@@ -80,3 +80,16 @@ header b.shared-place{font-size:16px;padding-inline:4px;white-space:nowrap}
  .award-results td:last-child:empty,.award-results th:last-child{display:none}
  .award-results :is(table,thead,tbody){display:block}
 }
+#award-summary button[aria-controls="award-results"]{margin-top:14px}
+#award-finals{margin-bottom:24px}
+#award-finals tr>:nth-child(2){text-align:left;font:inherit}
+#award-finals th:nth-child(2){font:400 17px Oswald,sans-serif}
+#award-finals tr>:last-child{width:1%;white-space:nowrap;text-align:right;color:var(--gold);font:400 18px Oswald,sans-serif;font-variant-numeric:tabular-nums}
+#award-finals td:first-child{width:34%}
+#award-finals td:first-child a{color:var(--ink)}
+@media(max-width:700px){
+ #award-finals tr>:last-child{display:block;grid-column:2;grid-row:1;width:auto;font-size:16px}
+ #award-finals tr>:nth-child(2){grid-column:1/-1;grid-row:2;overflow-wrap:anywhere}
+ #award-finals td:first-child{width:auto;overflow-wrap:anywhere}
+ #award-finals th:nth-child(2){display:none}
+}
