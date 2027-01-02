@@ -72,6 +72,67 @@
     renderFinals();
   };
 
+
+  const nav = document.querySelector('aside nav');
+  const stats = document.createElement('div');
+  stats.className = 'stats-label';
+  stats.textContent = ru ? 'Статистика' : 'Statistics';
+  nav.append(stats);
+  for (const [button,id] of [[finalButton,'category-results'],[toggle,'all-nominees']]) {
+    button.id = id;
+    const link = document.createElement('a');
+    link.href = '#'+id;
+    link.textContent = button.textContent;
+    nav.append(link);
+    function openTable() {
+      if (button.getAttribute('aria-expanded') !== 'true') button.click();
+    }
+    link.addEventListener('click', e => {
+      if (!e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) openTable();
+    });
+    function followHash() {
+      if (location.hash !== link.hash) return;
+      openTable();
+      button.scrollIntoView({block:'start',behavior:reduce.matches?'instant':'smooth'});
+    }
+    addEventListener('hashchange',followHash);
+    if (location.hash === link.hash) requestAnimationFrame(followHash);
+  }
+
+  const compact = document.createElement('button');
+  compact.className = 'award-compact';
+  compact.type = 'button';
+  const collapseLabel = ru ? 'Свернуть' : 'Collapse';
+  compact.textContent = collapseLabel;
+  compact.setAttribute('aria-expanded','true');
+  compact.setAttribute('aria-controls',Object.keys(polls).join(' '));
+  document.body.append(compact);
+  let bookmark;
+  compact.onclick = () => {
+    const line = innerWidth <= 900 ? nav.getBoundingClientRect().height + 12 : 28;
+    const top = el => el.getBoundingClientRect().top;
+    const current = Object.keys(polls).map(id => document.getElementById(id))
+      .filter(el => top(el) <= line+95).pop();
+    let anchor = top(summary) <= line+95
+      ? [summary,finalButton,toggle].filter(el => top(el) <= line+95).pop()
+      : current && (top(current) >= line-8 ? current :
+          [...current.querySelectorAll('article')].find(el => el.getBoundingClientRect().bottom > line) || current);
+    const restoring = bookmark && Math.abs(scrollY-bookmark.scroll) < 3;
+    if (restoring) anchor = bookmark.anchor;
+    const y = restoring ? bookmark.y : anchor && top(anchor);
+    document.querySelectorAll('.grid article').forEach(el => el.getAnimations().forEach(a => a.cancel()));
+    const folded = document.body.classList.toggle('awards-folded');
+    compact.textContent = folded ? (ru ? 'Развернуть' : 'Expand') : collapseLabel;
+    compact.setAttribute('aria-expanded',String(!folded));
+    document.body.style.paddingBottom = '';
+    if (anchor) {
+      const target = !restoring && anchor.matches('article') ? Math.max(y,line) : y;
+      const extra = Math.ceil(top(anchor)-target+innerHeight-document.body.getBoundingClientRect().bottom);
+      if (extra > 0) document.body.style.paddingBottom = extra+'px';
+      window.scrollTo({top:scrollY+top(anchor)-target,behavior:'instant'});
+      bookmark = folded ? {anchor,y,scroll:scrollY} : null;
+    }
+  };
   function renderFinals() {
     if (finals.hidden) return;
     const table = document.createElement('table');
